@@ -1,6 +1,6 @@
 Options available in the client area:
 1. ‘Reissue Certificate’ – use that option in order to reissue SSL certificate in case of:
-  1.1. lost private Key;
+  * lost private Key;
   * need to update CSR code
   * add or change SAN items for multi-domain SSL
 2. ‘Get Private Key’ – displays a private key (only if the CSR code is generated via the built-in CSR).

@@ -1,4 +1,5 @@
 ## Wiki Navigation
+* [Installation](https://github.com/gogetssl/whmcs-addon/wiki/Installation)
 * Supported Products
   * [SSL Certificates](https://github.com/gogetssl/whmcs-addon/wiki/Supported-Products)
 * Multi-Domain/SAN SSL

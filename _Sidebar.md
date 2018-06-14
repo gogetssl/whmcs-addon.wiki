@@ -2,8 +2,10 @@
 * [Installation](https://github.com/gogetssl/whmcs-addon/wiki/Installation)
   * [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration)
   * [Addon Feature Setup](https://github.com/gogetssl/whmcs-addon/wiki/Addon-Feature-setup)
-* Supported Products
-  * [SSL Certificates](https://github.com/gogetssl/whmcs-addon/wiki/Supported-Products)
+* Products
+  * SSL Certificates
+    * [Supported products](https://github.com/gogetssl/whmcs-addon/wiki/Supported-Products)
+    * Product Setup
 * Multi-Domain/SAN SSL
   * [Default Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)
   * [Buy More SAN](https://github.com/gogetssl/whmcs-addon/wiki/Buy-More-SAN)

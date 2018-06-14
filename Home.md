@@ -1,1 +1,1 @@
-Welcome to the whmcs-addon wiki!
+GoGetSSL For WHMCS is a provisioning module for WHMCS that will allow you to order certificates using the API provided by GoGetSSL.

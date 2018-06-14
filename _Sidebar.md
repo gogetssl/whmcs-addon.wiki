@@ -5,7 +5,7 @@
 * Products
   * SSL Certificates
     * [Supported products](https://github.com/gogetssl/whmcs-addon/wiki/Supported-Products)
-    * Product Setup
+    * [Product Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Product-Configuration)
 * Multi-Domain/SAN SSL
   * [Default Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)
   * [Buy More SAN](https://github.com/gogetssl/whmcs-addon/wiki/Buy-More-SAN)

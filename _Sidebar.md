@@ -11,6 +11,9 @@
 * Multi-Domain/SAN SSL
   * [Default Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)
   * [Buy More SAN](https://github.com/gogetssl/whmcs-addon/wiki/Buy-More-SAN)
+* Actions
+  * [Client area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Client-area))
+  * [Admin area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Client-area))
 * Notifications
   * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Notifications)
   * [Customers](https://github.com/gogetssl/whmcs-addon/wiki/Customers-notifications)

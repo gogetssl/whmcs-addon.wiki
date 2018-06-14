@@ -13,7 +13,7 @@
   * [Buy More SAN](https://github.com/gogetssl/whmcs-addon/wiki/Buy-More-SAN)
 * Actions
   * [Client area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Client-area))
-  * [Admin area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Client-area))
+  * [Admin area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Admin-Area))
 * Notifications
   * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Notifications)
   * [Customers](https://github.com/gogetssl/whmcs-addon/wiki/Customers-notifications)

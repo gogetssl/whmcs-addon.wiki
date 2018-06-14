@@ -1,6 +1,6 @@
 Using our WHMCS SSL addon you can sell Multi-Domain (SAN) SSL certificates. On that page, you will find manuals of setting up SAN items and table with default number of SAN items.
 
-### SAN items per SSL
+### SAN item amount per each SSL
 <html>
 <table>
   <tr>

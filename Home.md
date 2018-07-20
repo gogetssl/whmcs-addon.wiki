@@ -1,5 +1,3 @@
-GoGetSSL For WHMCS is a provisioning module for WHMCS that will allow you to order certificates using the API provided by GoGetSSL.
-
 ## Wiki Navigation
 * [Installation](https://github.com/gogetssl/whmcs-addon/wiki/Installation)
   * [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration)
@@ -16,6 +14,7 @@ GoGetSSL For WHMCS is a provisioning module for WHMCS that will allow you to ord
   * [Buy More SAN](https://github.com/gogetssl/whmcs-addon/wiki/Buy-More-SAN)
 * Actions
   * [Client area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Client-area))
+    * [Orders Summary](https://github.com/gogetssl/whmcs-addon/wiki/Orders-Summary)
   * [Admin area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Admin-Area))
 * Notifications
   * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Notifications)

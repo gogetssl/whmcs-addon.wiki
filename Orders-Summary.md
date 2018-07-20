@@ -8,4 +8,5 @@ The fragment of the `clientareahome.tpl` file with the integration code correctl
 placed:
 ![alt text](https://my.gogetssl.com/assets/img/whmcs_dash_01.jpg "Orders summary")
 After this operation GoGetSSL Orders Summary should be displayed in Client Area:
+![alt text](https://my.gogetssl.com/assets/img/whmcs_dash_02.jpg "Orders summary")
 

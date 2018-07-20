@@ -1,2 +1,5 @@
-Email template is adding during addon activation. If you want to send the certificate to customer, go to Admin Area, choose service and click on button "Resend Certificate".
+WHMCS SSL addon allows resending issued SSL certificate via Admin area to your customer
 
+1. Go to Admin Area
+2. Choose Service
+3. Click the "Resend Certificate" button 

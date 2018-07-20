@@ -10,6 +10,7 @@ GoGetSSL For WHMCS is a provisioning module for WHMCS that will allow you to ord
     * [Product Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Product-Configuration)
 * Order
   * [Configuation](https://github.com/gogetssl/whmcs-addon/wiki/Order-&-Configuration)
+  * [Manual Import](https://github.com/gogetssl/whmcs-addon/wiki/Manual-Import)
 * Multi-Domain/SAN SSL
   * [Default Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)
   * [Buy More SAN](https://github.com/gogetssl/whmcs-addon/wiki/Buy-More-SAN)
@@ -19,3 +20,4 @@ GoGetSSL For WHMCS is a provisioning module for WHMCS that will allow you to ord
 * Notifications
   * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Notifications)
   * [Customers](https://github.com/gogetssl/whmcs-addon/wiki/Customers-notifications)
+  * [Resend](https://github.com/gogetssl/whmcs-addon/wiki/Resend-SSL)

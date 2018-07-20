@@ -1,1 +1,11 @@
-new
+## Integration GoGetSSL Orders Summary with Client Area
+In order to display GoGetSSL Orders Summary on the Client Area home page:
+1. Open the file: `your_whmcs/templates/your_template/clientareahome.tpl`
+2. Find the following line: `{foreach from=$addons_html item=addon_html}`
+3. Add this code above that line: `{$sslSummaryIntegrationCode}`
+
+The fragment of the `clientareahome.tpl` file with the integration code correctly
+placed:
+![alt text](https://my.gogetssl.com/assets/img/whmcs_dash_01.jpg "Orders summary")
+After this operation GoGetSSL Orders Summary should be displayed in Client Area:
+

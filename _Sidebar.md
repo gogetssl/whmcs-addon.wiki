@@ -2,6 +2,7 @@
 * [Installation](https://github.com/gogetssl/whmcs-addon/wiki/Installation)
   * [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration)
   * [Addon Feature Setup](https://github.com/gogetssl/whmcs-addon/wiki/Addon-Feature-setup)
+  * [Translation](https://github.com/gogetssl/whmcs-addon/wiki/translation)
 * Products
   * SSL Certificates
     * [Supported products](https://github.com/gogetssl/whmcs-addon/wiki/Supported-Products)

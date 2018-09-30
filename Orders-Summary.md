@@ -4,6 +4,9 @@ In order to display GoGetSSL Orders Summary on the Client Area home page:
 2. Find the following line: `{foreach from=$addons_html item=addon_html}`
 3. Add this code above that line: `{$sslSummaryIntegrationCode}`
 
+Please Note: In order to enable load current SSL orders status, please set up a following cron command line (every 4 hours suggested): 
+<pre><b>1 */4 * * * php -q /var/www/whmcs/modules/addons/GGSSLWHMCS/cron/certificateStatsLoader.php</b></pre>
+
 The fragment of the `clientareahome.tpl` file with the integration code correctly
 placed:
 

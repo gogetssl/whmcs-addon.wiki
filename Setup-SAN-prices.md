@@ -1,1 +1,1 @@
-![alt text](https://my.gogetssl.com/assets/img/whmcs_product_san_01.jpg "SAN Configuration")
+![alt text](https://s3.eu-central-1.amazonaws.com/gogetssl-cdn/github/whmcs_product_san_01.jpg "SAN Configuration")

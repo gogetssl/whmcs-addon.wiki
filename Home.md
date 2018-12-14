@@ -5,6 +5,7 @@
   * [Translation](https://github.com/gogetssl/whmcs-addon/wiki/translation)
   * [CRON Jobs](https://github.com/gogetssl/whmcs-addon/wiki/CRON-Jobs)
   * [Migration to v.2](https://github.com/gogetssl/whmcs-addon/wiki/Migration-to-v.2)
+  * [Commision Rules](https://github.com/gogetssl/whmcs-addon/wiki/Commision-rules)
 * Products
   * SSL Certificates
     * [Supported products](https://github.com/gogetssl/whmcs-addon/wiki/Supported-Products)
@@ -20,6 +21,7 @@
   * [Client area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Client-area))
     * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal)
     * [Orders Summary](https://github.com/gogetssl/whmcs-addon/wiki/Orders-Summary)
+    * [Additional](https://github.com/gogetssl/whmcs-addon/wiki/Additional-Integration)
   * [Admin area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Admin-Area))
 * Notifications
   * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Notifications)

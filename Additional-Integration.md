@@ -5,20 +5,22 @@ page:
 
 1. Open the file:
 your_whmcs/templates/your_template/clientareaproductdetails.tpl
-2. Find the following line: <br>**<i class="fa fa-{if $type eq "hostingaccount" || $type =="reselleraccount"}hddo{elseif $type eq "server"}database{else}archive{/if} fa-stack-1x fainverse"></i&gt;**
+2. Find the following line: <br>**<i class="fas fa-{if $type eq "hostingaccount" || $type ==
+"reselleraccount"}hdd{elseif $type eq "server"}database{else}archive{/if} fastack-
+1x fa-inverse"></i&gt;**
 
 3. Replace it with this code:<br>
 **{if $customProductDetailsIcon }
 <i class="fab fa-customexpeditedssl fa-stack-1x fa-inverse"></i>
 {else}
-<i class="fa fa-{if $type eq "hostingaccount" || $type
-=="reselleraccount"}hdd-o{elseif $type eq
-"server"}database{else}archive{/if} fa-stack-1x fa-inverse"></i>
+<i class="fas fa-{if $type eq "hostingaccount" || $type ==
+"reselleraccount"}hdd{elseif $type eq "server"}database{else}archive{/if}
+fa-stack-1x fa-inverse"></i>
 {/if}**
 
 4. And add the code on the top of the file:
 {if $customSSLCenterAssetsURL}
- <link rel="stylesheet" href="{$customSSLCenterAssetsURL}/css/all2.min.css">
+<link rel="stylesheet" href="{$customSSLCenterAssetsURL}/css/all2.min.css">
 {/if}
 <br><br>
 5. File should look like below:
@@ -63,4 +65,14 @@ value="{$LANG.invoicesbacktoclientarea}" class="btn btn-default" /></p>
 </form>
 {/if}
 ```
+### Renewal Invoices
 
+Changing from Overdue in unpaid to Payemnt Pending
+
+1. Open the file: <br>
+**your_whmcs/templates/your_template/viewinvoice.tpl**
+2. Find the following line:<br>
+**{if $status eq "Unpaid" && $allowchangegateway}**
+3. Replace it with this code:<br>
+**{if ($status eq "Unpaid" || $status eq "Payment Pending") &&
+$allowchangegateway}**

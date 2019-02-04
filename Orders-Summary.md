@@ -12,6 +12,7 @@ placed:
 
 ![alt text](https://my.gogetssl.com/assets/img/whmcs_dash_01.jpg "Orders summary")
 
+For statistics to be up to date, you must configure the Cron task associated with the SSL Orders Summary section. To do this, follow the path: "WHMCS -> "Addons" -> "SSLCENTER WHMCS" -> "Configuration"
 After this operation GoGetSSL Orders Summary should be displayed in Client Area:
 
 ![alt text](https://my.gogetssl.com/assets/img/whmcs_dash_02.jpg "Orders summary")

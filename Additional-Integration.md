@@ -67,7 +67,7 @@ value="{$LANG.invoicesbacktoclientarea}" class="btn btn-default" /></p>
 ```
 ### Renewal Invoices
 
-Changing from Overdue in unpaid to Payemnt Pending
+Changing from Overdue in unpaid to Payment Pending
 
 1. Open the file: <br>
 **your_whmcs/templates/your_template/viewinvoice.tpl**

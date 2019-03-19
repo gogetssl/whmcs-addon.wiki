@@ -1,2 +1,2 @@
 The SSL addon allows customization and translation to other languages. 
-Please check the [translation file](https://github.com/gogetssl/whmcs-addon/blob/master/modules/addons/GGSSLWHMCS/langs/english.php)
+Please check the [translation file](https://github.com/gogetssl/whmcs-addon/blob/master/modules/addons/SSLCENTERWHMCS/langs/english.php)

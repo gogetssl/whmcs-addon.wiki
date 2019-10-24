@@ -29,4 +29,5 @@
   * [Resend](https://github.com/gogetssl/whmcs-addon/wiki/Resend-SSL)
 * Errors and problems
   * [Most common issues](https://github.com/gogetssl/whmcs-addon/wiki/Errors-and-Problems) 
+  * [Activity LOG](https://github.com/gogetssl/whmcs-addon/wiki/activity-log) 
 

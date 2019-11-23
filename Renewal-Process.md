@@ -12,14 +12,31 @@ The order will be sent to the renewal process with EXACTLY the same data as the 
 ### Renew - New Order
 The SSL addon would create a new renewal order if the option is selected. IF the order not selected the Addon would use the same order to renew the SSL, in that case, all control under expiring SSL will be lost and data will be overwritten by the new order. 
 
-### Auto Setup
+### One-time / Recurring settings
+* Send expiration notifications, if SELECTED the WHMCS would start sending an expiration notification to customers before 90-60-45-30-15 days. 
+* Create an automatical renewal invoice, if SELECTED the WHMCS would create renewal order before X days of expiration. Once the customer makes the payment the system would process renewal according to settings "Renew - New Order" and "Automatic processing of renewal orders"
+
+### Auto Setup (Product settings)
 All products within WHMCS should use two options ONLY. All other options are not suggested and may cause SSL addon working improperly
 * Automatically setup the product as soon as the first payment is received;
 * OR Automatically setup the product as soon as an order is placed.
 
-### Renewal workflow
-* Once the button "Clicked" by the customer the WHMCS would generate New invoice to pay with the "Payment Pending" status.
-* Once invoice paid  
+## Renewal workflow scenario
+### Manual Renewal process
+* The Renewal process can be started using the "Renew" button from the Client area.
+* Once the button clicked the WHMCS would create new renewal invoice with "Payment Pending" status
+* Once the invoice paid the system would process Renewal logics.
+  * "Renew - New Order"
+    * NOT selected. In that case, the WHMCS would use the original order to renew the SSL. No new duplicate order will exist. In that case, all data will be overwritten and no option to reissue/manage original expiring SSL.
+    * selected. Two separate orders will be available for customers, one with expiring cert another one new one. 
+  * Automatic processing of renewal orders
+    * NOT Selected. In that case, the WHMCS would not use original data during renewal and renewal order would have "Configuration" status, the customer will receive the email with a request to configure SSL
+    * Selected. All original data will be used to renew and send an order via API. There is a risk to have a problem, as new rules for SSL may reject the renewal data, for example, blocked TLD zone or Country, new minimal CSR bit size or Key, in that case, the order would stuck for a manual fix. Of course, such significant changes happens not often, but we have to notify you about taking the risk.
+### Automatical Renewal process
+The process is exactly the same as the manual scenario with just one difference, no need to click the RENEW button as the module would generate a renewal invoice automatically. 
+* "Create an automatical renewal invoice" must be selected
+
+
 
 
 

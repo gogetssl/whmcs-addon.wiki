@@ -20,7 +20,6 @@
   * [Buy More SAN](https://github.com/gogetssl/whmcs-addon/wiki/Buy-More-SAN)
 * Actions
   * [Client area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Client-area))
-    * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal)
     * [Orders Summary](https://github.com/gogetssl/whmcs-addon/wiki/Orders-Summary)
     * [Additional](https://github.com/gogetssl/whmcs-addon/wiki/Additional-Integration)
   * [Admin area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Admin-Area))

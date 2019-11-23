@@ -1,10 +1,23 @@
 Review next points to finalize the Installation/Setup process.
 
-1. Check the ‘Allow To Use CSR Generator’ box to enable clients to generate a CSR code with the built-in CSR generator.
+### Cron job
+Please check the [Cron Jobs](https://github.com/gogetssl/whmcs-addon/wiki/CRON-Jobs) section for more details
 
-2. Move on to the ‘Technical Contact’ section or check the ‘Use Administrative Contact Details’ box instead to use the administrator as a technical contact and click on ‘Save’. In that case, your fixed technical contacts will be added to all orders. We do not suggest that option.
+### Renewal Settings
+Please check the [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Process) section for more details
 
-3. The last step is setting up a CRON job in order to synchronize the ‘Next Due Date’ of the WHMCS services with the expiration date of the ordered SLL certificates. To do that, follow the path: ‘WHMCS’ → ‘Addons’ → ‘GGSSL WHMCS’ →
-‘Configuration’.
+### Allow To Use CSR Generator
+Check the ‘Allow To Use CSR Generator’ box to enable clients to generate a CSR code with the built-in CSR generator. In that case, The Private key will be stored on WHMCS with the option to download it via the client area.
 
-4. Automatic processing of renewal orders - if option enabled the WHMCS system would create new order and invoice, once invoice paid the system would send original order to renewal with exactly same data. If disabled the system creates new order and invoice, once paid WHMCS would sent configuration email to customer to submit CSR and order details.
+### Send Certificate Email Template
+Using that section you can select the e-mail template from the list to send issued SSL certificate to the customer.
+
+### Client Area Orders Summary
+Option to show/hide SSL order summary in the client area
+![alt text](https://gogetssl-cdn.s3.eu-central-1.amazonaws.com/github/whmcs_summary.png "SSL addon summary")
+
+### Validation Settings
+Option to disable E-mail Domain validation method keeping only HTTP/HTTPS and DNS CNAME
+
+### Technical Contact
+Check the ‘Use Administrative Contact Details’ box to use the administrator as a technical contact. You can also enter your fixed technical contacts to be added to all orders. We do not suggest that option.

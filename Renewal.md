@@ -1,1 +1,0 @@
-There is Renewal button appearing in the Client area starting at v1.0.34 SSL addon release. The button appears before 90-days of SSL expiration. The system would create new invoice and order for renewal once customer clicks the "Renew" button.

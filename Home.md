@@ -13,6 +13,7 @@
     * [Product Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Product-Configuration)
 * Order
   * [Configuation](https://github.com/gogetssl/whmcs-addon/wiki/Order-&-Configuration)
+  * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Process)
   * [Manual Import](https://github.com/gogetssl/whmcs-addon/wiki/Manual-Import)
 * Multi-Domain/SAN SSL
   * [Default Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)
@@ -20,7 +21,6 @@
   * [Buy More SAN](https://github.com/gogetssl/whmcs-addon/wiki/Buy-More-SAN)
 * Actions
   * [Client area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Client-area))
-    * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal)
     * [Orders Summary](https://github.com/gogetssl/whmcs-addon/wiki/Orders-Summary)
     * [Additional](https://github.com/gogetssl/whmcs-addon/wiki/Additional-Integration)
   * [Admin area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Admin-Area))

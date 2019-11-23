@@ -3,6 +3,9 @@ Review next points to finalize the Installation/Setup process.
 ### Cron job
 Please check the [Cron Jobs](https://github.com/gogetssl/whmcs-addon/wiki/CRON-Jobs) section for more details
 
+### Logs Settings
+Option to Force STOP logging any module activity
+
 ### Renewal Settings
 Please check the [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Process) section for more details
 

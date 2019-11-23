@@ -12,7 +12,8 @@ The order will be sent to the renewal process with EXACTLY the same data as the 
 ### Renew - New Order
 The SSL addon would create a new renewal order if the option is selected. IF the order not selected the Addon would use the same order to renew the SSL, in that case, all control under expiring SSL will be lost and data will be overwritten by the new order. 
 
-### One-time / Recurring settings
+### One-time / Recurring settings (NOT suggested)
+The current feature was requested by multiple resellers, however it is not suggested to use. The most common issue is that it may create duplicate renewal invoices since the WHMCS may create own renewal invoice and SSL addon the duplicate one. We suggest using the standard recurring option of WHMCS. If the customer is One-time, he can always use the RENEW button manually from the client area. The recurring would have a renewal invoice by WHMCS itself.
 * Send expiration notifications, if SELECTED the WHMCS would start sending an expiration notification to customers before 90-60-45-30-15 days. 
 * Create an automatical renewal invoice, if SELECTED the WHMCS would create renewal order before X days of expiration. Once the customer makes the payment the system would process renewal according to settings "Renew - New Order" and "Automatic processing of renewal orders"
 

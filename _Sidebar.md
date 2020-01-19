@@ -17,6 +17,7 @@
 * Client Area
   * [Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Configuration)
   * [Action Buttons](https://github.com/gogetssl/whmcs-addon/wiki/Action-Buttons)
+  * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Process)
 * Multi-Domain/SAN SSL
   * [Default Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)
   * [Setup SAN prices](https://github.com/gogetssl/whmcs-addon/wiki/Setup-SAN-prices)

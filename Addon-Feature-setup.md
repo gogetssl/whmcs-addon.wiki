@@ -1,4 +1,4 @@
-Review next points to finalize the Installation/Setup process.
+### Review next points to finalize the Installation/Setup process.
 
 ### Cron job
 Please check the [Cron Jobs](https://github.com/gogetssl/whmcs-addon/wiki/CRON-Jobs) section for more details

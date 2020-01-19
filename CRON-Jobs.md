@@ -1,4 +1,4 @@
-Here is a list of all available CRON jobs used by our SSL Add-on.
+### Here is a list of all available CRON jobs used by our SSL Add-on.
 
 In order to enable automatic synchronization, please set up a following CRON command line (every hour suggested): 
 <pre><b>0 */1 * * * php -q /var/www/whmcs/modules/addons/GGSSLWHMCS/cron/cron.php</b></pre>

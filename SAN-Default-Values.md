@@ -10,123 +10,170 @@ Using our WHMCS SSL addon you can sell Multi-Domain (SAN) SSL certificates. On t
     <th>Maximum number of domains</th>
   </tr>
   <tr>
-    <td>Comodo</td>
-    <td>Multi-Domain EV SSL</td>
+    <td>GoGetSSL™ </td>
+    <td>BusinessTrust EV SAN</td>
     <td>3</td>
     <td>250</td>
   </tr>
   <tr>
-    <td>Comodo</td>
+     <td>GoGetSSL™ </td>
+    <td>BusinessTrust SAN</td>
+    <td>3</td>
+    <td>250</td>
+  </tr>
+  <tr>
+     <td>GoGetSSL™ </td>
     <td>Multi-Domain SSL</td>
     <td>3</td>
     <td>250</td>
   </tr>
   <tr>
-    <td>Comodo</td>
+     <td>GoGetSSL™ </td>
     <td>Multi-Domain Wildcard SSL</td>
+    <td>3*</td>
+    <td>250</td>
+  </tr>
+  <tr>
+    <td>GoGetSSL™ </td>
+    <td>Public IP SAN</td>
+    <td>2</td>
+    <td>250</td>
+  </tr>
+  <tr>
+    <td>Sectigo</td>
+    <td>EnterpriseSSL Pro EV MDC</td>
     <td>3</td>
     <td>250</td>
   </tr>
   <tr>
-    <td>Comodo</td>
-    <td>PositiveSSL EV Multi-Domain</td>
+    <td>Sectigo</td>
+    <td>Multi-Domain EV SSL</td>
     <td>3</td>
     <td>250</td>
   </tr>
   <tr>
-    <td>Comodo</td>
-    <td>PositiveSSL Multi-Domain</td>
-    <td>3</td>
-    <td>250</td>
-  </tr>
-  <tr>
-    <td>Comodo</td>
-    <td>PositiveSSL Multi-Domain Wildcard</td>
-    <td>4*</td>
-    <td>250</td>
-  </tr>
-  <tr>
-    <td>Comodo</td>
-    <td>UCC DV</td>
-    <td>3</td>
-    <td>250</td>
-  </tr>
-  <tr>
-    <td>Comodo</td>
-    <td>UCC OV</td>
+    <td>Sectigo</td>
+    <td>Multi-Domain SSL</td>
     <td>3</td>
     <td>250</td>
   </tr>
    <tr>
-    <td>Comodo</td>
-    <td>UCC OV Wildcard</td>
-    <td>3</td>
+    <td>Sectigo</td>
+    <td>Multi-Domain Wildcard SSL</td>
+    <td>3*</td>
     <td>250</td>
   </tr>
   <tr>
-    <td>Comodo</td>
+    <td>Sectigo</td>
     <td>EnterpriseSSL Pro EV MDC</td>
     <td>3</td>
     <td>250</td>
   </tr>
    <tr>
+    <td>Sectigo</td>
+    <td>PositiveSSL EV MDC</td>
+    <td>3</td>
+    <td>250</td>
+  </tr>
+   <tr>
+    <td>Sectigo</td>
+    <td>PositiveSSL Multi-Domain</td>
+    <td>3</td>
+    <td>250</td>
+  </tr>
+  <tr>
+    <td>Sectigo</td>
+    <td>PositiveSSL Multi-Domain Wildcard</td>
+    <td>3*</td>
+    <td>250</td>
+  </tr>
+  <tr>
+    <td>Sectigo</td>
+    <td>PositiveSSL Multi-Domain Wildcard (3 SAN)</td>
+    <td>3*</td>
+    <td>250</td>
+  </tr>
+  <tr>
+     <td>Sectigo</td>
+    <td>SSL UCC DV</td>
+    <td>3</td>
+    <td>250</td>
+  </tr>
+  <tr>
+    <td>Sectigo</td>
+    <td>SSL UCC OV</td>
+    <td>3</td>
+    <td>250</td>
+  </tr>
+  <tr>
+   <td>Sectigo</td>
+    <td>UCC DV Wildcard SSL</td>
+    <td>3*</td>
+    <td>250</td>
+  </tr>
+   <tr>
+  <td>Sectigo</td>
+    <td>UCC OV Wildcard SSL</td>
+    <td>3*</td>
+    <td>250</td>
+  </tr>
+  <tr>
     <td>GeoTrust</td>
     <td>QuickSSL Premium SAN</td>
     <td>5**</td>
     <td>5</td>
   </tr>
-   <tr>
-    <td>GeoTrust</td>
-    <td>GeoTrust TrueBusinessID SAN</td>
+  <tr>
+   <td>GeoTrust</td>
+    <td>TrueBusinessID EV SAN</td>
     <td>5</td>
-    <td>99</td>
+    <td>250</td>
   </tr>
-  <tr>
-    <td>GeoTrust</td>
-    <td>GeoTrust TrueBusinessID EV SAN</td>
+	 <tr>
+  <td>GeoTrust</td>
+    <td>TrueBusinessID SAN</td>
     <td>5</td>
-    <td>99</td>
+    <td>250</td>
   </tr>
   <tr>
-    <td>Symantec</td>
-    <td>Symantec Secure Site</td>
+ <td>GeoTrust</td>
+    <td>TrueBusinessID SAN Wildcard</td>
+    <td>5</td>
+    <td>250</td>
+  </tr> <tr>
+	 <td>Symantec</td>
+    <td>Secure Site</td>
     <td>1</td>
-    <td>99</td>
-  </tr>
-  <tr>
-    <td>Symantec</td>
-    <td>Symantec Secure Site EV</td>
+    <td>250</td>
+  </tr> <tr>
+	 <td>Symantec</td>
+    <td>Secure Site EV</td>
     <td>1</td>
-    <td>99</td>
-  </tr>
-  <tr>
-    <td>Symantec</td>
-    <td>Symantec Secure Site Pro</td>
+    <td>250</td>
+  </tr> <tr>
+ <td>Symantec</td>
+    <td>Secure Site PRO</td>
     <td>1</td>
-    <td>99</td>
-  </tr>
-  <tr>
-    <td>Symantec</td>
-    <td>Symantec Secure Site Pro EV</td>
+    <td>250</td>
+  </tr> <tr>
+ <td>Symantec</td>
+    <td>Secure Site PRO EV</td>
     <td>1</td>
-    <td>99</td>
-  </tr>
-   <tr>
-    <td>Thawte</td>
+    <td>250</td>
+  </tr> <tr>
+ <td>Thawte</td>
+    <td>SSL Web Server Multi-Domain Wildcard</td>
+    <td>1</td>
+    <td>250</td>
+  </tr> <tr>
+ <td>Thawte</td>
     <td>Web Server EV</td>
     <td>1</td>
-    <td>99</td>
-  </tr>
-  <tr>
-    <td>Thawte</td>
+    <td>250</td>
+  </tr> <tr>
+	<td>Thawte</td>
     <td>Web Server SSL</td>
     <td>1</td>
-    <td>99</td>
-  </tr>
-  <tr>
-    <td>GGSSL</td>
-    <td>GGSSL Multi-Domain SSL</td>
-    <td>3</td>
     <td>250</td>
   </tr>
 </table>

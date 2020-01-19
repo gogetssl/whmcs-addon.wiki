@@ -1,64 +1,77 @@
 You are allowed to resell all of our SSL products listed below:
 
-### Comodo
-- Comodo Elite SSL
-- Comodo Essential SSL
-- Comodo Essential Wildcard SSL
-- Comodo EV Code Signing SSL
-- Comodo EV SSL
-- Comodo InstantSSL
-- Comodo InstantSSL Premium
-- Comodo InstantSSL Pro
-- Comodo Intel vPro AMT
-- Comodo Multi-Domain EV SSL
-- Comodo Multi-Domain SSL
-- Comodo Multi-Domain Wildcard SSL
-- Comodo Platinum SSL
-- Comodo PositiveSSL
-- Comodo PositiveSSL EV
-- Comodo PositiveSSL EV Multi-Domain
-- Comodo PositiveSSL Multi-Domain
-- Comodo PositiveSSL Multi-Domain Wildcard
-- Comodo Premium Wildcard SSL
-- Comodo SSL Certificate
-- Comodo SSL Certificate Wildcard
-- Comodo SSL UCC DV
-- Comodo SSL UCC OV
-- Comodo SSL UCC OV Wildcard
-- Comodo 90-day Trial SSL
-- Comodo EnterpriseSSL
-- Comodo EnterpriseSSL Pro
-- Comodo EnterpriseSSL Pro EV
-- Comodo EnterpriseSSL Pro EV MDC
-- Comodo EnterpriseSSL Pro Wildcard 
+### GoGetSSL
+* GoGetSSL™ BusinessTrust
+* GoGetSSL™ BusinessTrust EV
+* GoGetSSL™ BusinessTrust EV SAN
+* GoGetSSL™ BusinessTrust SAN
+* GoGetSSL™ BusinessTrust Wildcard
+* GoGetSSL™ Domain SSL
+* GoGetSSL™ Multi-Domain SSL
+* GoGetSSL™ Multi-Domain Wildcard SSL
+* GoGetSSL™ Public IP SAN
+* GoGetSSL™ Unlimited Trial
+* GoGetSSL™ Wildcard SSL
 
-### GeoTrust
-- GeoTrust QuickSSL Premium
-- GeoTrust QuickSSL Premium SAN
-- GeoTrust QuickSSL Premium Wildcard
-- GeoTrust TrueBusinessID
-- GeoTrust TrueBusinessID SAN
-- Geotrust TrueBusinessID Wildcard
-- GeoTrust TrueBusinessID EV
-- GeoTrust TrueBusinessID EV SAN
+### Sectigo (formerly Comodo CA)
+* Sectigo EnterpriseSSL
+* Sectigo EnterpriseSSL Pro
+* Sectigo EnterpriseSSL Pro EV
+* Sectigo EnterpriseSSL Pro EV MDC
+* Sectigo EnterpriseSSL Pro Wildcard
+* Sectigo Essential SSL
+* Sectigo Essential Wildcard SSL
+* Sectigo EV SSL
+* Sectigo InstantSSL
+* Sectigo InstantSSL Premium
+* Sectigo InstantSSL Pro
+* Sectigo Multi-Domain EV SSL
+* Sectigo Multi-Domain SSL
+* Sectigo Multi-Domain Wildcard SSL
+* Sectigo PositiveSSL
+* Sectigo PositiveSSL EV
+* Sectigo PositiveSSL EV MDC
+* Sectigo PositiveSSL Multi-Domain
+* Sectigo PositiveSSL Multi-Domain Wildcard
+* Sectigo PositiveSSL Multi-Domain Wildcard (3 SAN)
+* Sectigo PositiveSSL Wildcard
+* Sectigo Premium Wildcard SSL
+* Sectigo SSL Certificate
+* Sectigo SSL UCC DV
+* Sectigo SSL UCC OV
+* Sectigo SSL Wildcard
+* Sectigo Trial SSL
+* Sectigo UCC DV Wildcard SSL
+* Sectigo UCC OV Wildcard SSL
 
-### Symantec
-- Symantec Secure Site
-- Symantec Secure Site EV
-- Symantec Secure Site Pro
-- Symantec Secure Site Pro EV
-- Symantec Secure Site Pro Wildcard
-- Symantec Secure Site Wildcard
+### GeoTrust 
+* GeoTrust QuickSSL Premium
+* GeoTrust QuickSSL Premium SAN
+* GeoTrust QuickSSL Premium Wildcard
+* GeoTrust TrueBusinessID
+* GeoTrust TrueBusinessID EV
+* GeoTrust TrueBusinessID EV SAN
+* GeoTrust TrueBusinessID SAN
+* GeoTrust TrueBusinessID SAN Wildcard
+* GeoTrust TrueBusinessID Wildcard
+
+### RapidSSL
+* RapidSSL Standard
+* RapidSSL Trial
+* RapidSSL WildcardSSL
+
+### Symantec (DigiCert CA)
+* Symantec Secure Site
+* Symantec Secure Site EV
+* Symantec Secure Site PRO
+* Symantec Secure Site PRO EV
+* Symantec Secure Site PRO Wildcard
+* Symantec Secure Site Wildcard
 
 ### Thawte
-- Thawte SSL 123
-- Thawte SSL 123 Wildcard
-- Thawte Web Server EV
-- Thawte Web Server SSL
-- Thawte Wildcard SSL
-
-### GGSSL
-- GGSSL Domain SSL
-- GGSSL TrialSSL
-- GGSSL Wildcard SSL
-- GGSSL Multi-Domain SSL
+* Thawte SSL 123
+* Thawte SSL 123 Wildcard
+* Thawte SSL Web Server Multi-Domain Wildcard
+* Thawte Web Server EV
+* Thawte Web Server SSL
+* Thawte Wildcard SSL Certificate

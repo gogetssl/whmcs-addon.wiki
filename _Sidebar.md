@@ -5,7 +5,6 @@
   * [Addon Feature Setup](https://github.com/gogetssl/whmcs-addon/wiki/Addon-Feature-setup)
   * [Translation](https://github.com/gogetssl/whmcs-addon/wiki/translation)
   * [CRON Jobs](https://github.com/gogetssl/whmcs-addon/wiki/CRON-Jobs)
-  * [Migration to v.2](https://github.com/gogetssl/whmcs-addon/wiki/Migration-to-v.2)
   * [Commision Rules](https://github.com/gogetssl/whmcs-addon/wiki/Commision-rules)
   * [LOG Settings](https://github.com/gogetssl/whmcs-addon/wiki/Log-Settings)
   * [Product Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Product-Configuration)
@@ -13,6 +12,7 @@
   * [Customization](https://github.com/gogetssl/whmcs-addon/wiki/Customization)
   * [Orders Summary](https://github.com/gogetssl/whmcs-addon/wiki/Orders-Summary)
   * [Setup SAN prices](https://github.com/gogetssl/whmcs-addon/wiki/Setup-SAN-prices)
+  * [Migration to v.2](https://github.com/gogetssl/whmcs-addon/wiki/Migration-to-v.2)
 * Products
   * [SSL Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SSL-Certificates)
   * [SAN Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)

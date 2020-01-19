@@ -10,6 +10,7 @@
   * [LOG Settings](https://github.com/gogetssl/whmcs-addon/wiki/Log-Settings)
   * [Product Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Product-Configuration)
   * [Manual Import](https://github.com/gogetssl/whmcs-addon/wiki/Manual-Import)
+  * [Customization](https://github.com/gogetssl/whmcs-addon/wiki/Customization)
 * Products
   * [SSL Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SSL-Certificates)
 * Client Area
@@ -25,7 +26,7 @@
 * Actions
   * [Client area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Client-area))
   * [Orders Summary](https://github.com/gogetssl/whmcs-addon/wiki/Orders-Summary)
-  * [Additional](https://github.com/gogetssl/whmcs-addon/wiki/Additional-Integration)
+
 * Notifications
   * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Notifications)
   * [Customers](https://github.com/gogetssl/whmcs-addon/wiki/Customers-notifications)

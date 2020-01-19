@@ -1,5 +1,5 @@
 ## Wiki Navigation
-* [Installation](https://github.com/gogetssl/whmcs-addon/wiki/Installation)
+* [Installation/Setup](https://github.com/gogetssl/whmcs-addon/wiki/Installation)
   * [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration)
   * [Addon Feature Setup](https://github.com/gogetssl/whmcs-addon/wiki/Addon-Feature-setup)
   * [Translation](https://github.com/gogetssl/whmcs-addon/wiki/translation)
@@ -23,9 +23,8 @@
   * [Buy More SAN](https://github.com/gogetssl/whmcs-addon/wiki/Buy-More-SAN)
 * Actions
   * [Client area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Client-area))
-    * [Orders Summary](https://github.com/gogetssl/whmcs-addon/wiki/Orders-Summary)
-    * [Additional](https://github.com/gogetssl/whmcs-addon/wiki/Additional-Integration)
-
+  * [Orders Summary](https://github.com/gogetssl/whmcs-addon/wiki/Orders-Summary)
+  * [Additional](https://github.com/gogetssl/whmcs-addon/wiki/Additional-Integration)
 * Notifications
   * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Notifications)
   * [Customers](https://github.com/gogetssl/whmcs-addon/wiki/Customers-notifications)

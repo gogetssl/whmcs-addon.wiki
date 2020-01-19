@@ -1,4 +1,4 @@
-Options available in the admin area:
+### Options available in the admin area:
 
 1. ‘Create’ – initiates the certificate ordering process. After clicking on the product, it changes to ‘Active’ and clients in their client area are enabled to configure the certificate.
 2. ‘Suspend’ – suspends a service in the WHMCS. The client is not able to configure or manage the certificate.

@@ -1,5 +1,5 @@
 ## Wiki Navigation
-* [Installation](https://github.com/gogetssl/whmcs-addon/wiki/Installation)
+* [Installation/Settings](https://github.com/gogetssl/whmcs-addon/wiki/Installation)
   * [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration)
   * [Addon Feature Setup](https://github.com/gogetssl/whmcs-addon/wiki/Addon-Feature-setup)
   * [Translation](https://github.com/gogetssl/whmcs-addon/wiki/translation)
@@ -7,12 +7,10 @@
   * [Migration to v.2](https://github.com/gogetssl/whmcs-addon/wiki/Migration-to-v.2)
   * [Commision Rules](https://github.com/gogetssl/whmcs-addon/wiki/Commision-rules)
   * [LOG Settings](https://github.com/gogetssl/whmcs-addon/wiki/Log-Settings)
-* Products
-  * SSL Certificates
-    * [Supported products](https://github.com/gogetssl/whmcs-addon/wiki/Supported-Products)
-    * [Product Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Product-Configuration)
-* Order
+  * [Product Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Product-Configuration)
   * [Manual Import](https://github.com/gogetssl/whmcs-addon/wiki/Manual-Import)
+* Products
+  * [SSL Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SSL-Certificates)
 * Client Area
   * [Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Configuration)
   * [Action Buttons](https://github.com/gogetssl/whmcs-addon/wiki/Action-Buttons)

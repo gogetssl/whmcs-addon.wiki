@@ -14,16 +14,16 @@
   * [Orders Summary](https://github.com/gogetssl/whmcs-addon/wiki/Orders-Summary)
 * Products
   * [SSL Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SSL-Certificates)
+  * [SAN Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)
 * Client Area
   * [Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Configuration)
   * [Action Buttons](https://github.com/gogetssl/whmcs-addon/wiki/Action-Buttons)
   * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Process)
+  * [Buy More SAN](https://github.com/gogetssl/whmcs-addon/wiki/Buy-More-SAN)
 * Admin Area 
   * [Actions](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Admin-Area))
 * Multi-Domain/SAN SSL
-  * [Default Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)
   * [Setup SAN prices](https://github.com/gogetssl/whmcs-addon/wiki/Setup-SAN-prices)
-  * [Buy More SAN](https://github.com/gogetssl/whmcs-addon/wiki/Buy-More-SAN)
 * Notifications
   * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Notifications)
   * [Customers](https://github.com/gogetssl/whmcs-addon/wiki/Customers-notifications)

@@ -1,5 +1,5 @@
 ## Wiki Navigation
-* [Installation/Settings](https://github.com/gogetssl/whmcs-addon/wiki/Installation)
+* [Installation](https://github.com/gogetssl/whmcs-addon/wiki/Installation)
   * [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration)
   * [Addon Feature Setup](https://github.com/gogetssl/whmcs-addon/wiki/Addon-Feature-setup)
   * [Translation](https://github.com/gogetssl/whmcs-addon/wiki/translation)

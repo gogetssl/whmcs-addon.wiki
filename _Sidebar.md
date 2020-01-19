@@ -26,7 +26,6 @@
 * Actions
   * [Client area](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Client-area))
   * [Orders Summary](https://github.com/gogetssl/whmcs-addon/wiki/Orders-Summary)
-
 * Notifications
   * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Notifications)
   * [Customers](https://github.com/gogetssl/whmcs-addon/wiki/Customers-notifications)

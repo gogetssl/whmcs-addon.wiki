@@ -16,7 +16,9 @@ Check the ‘Allow To Use CSR Generator’ box to enable clients to generate a C
 Using that section you can select the e-mail template from the list to send issued SSL certificate to the customer.
 
 ### Client Area Orders Summary
-Option to show/hide SSL order summary in the client area
+* Option to show/hide SSL order summary in the client area
+* List of pages with visible sidebar. Enter a list of pages separated by a comma, if you leave the field sidbear empty it will be visible on each page. (for example clientareaproducts,clientareaproductdetails,clientareainvoices)
+
 ![alt text](https://gogetssl-cdn.s3.eu-central-1.amazonaws.com/github/whmcs_summary.png "SSL addon summary")
 
 ### Validation Settings

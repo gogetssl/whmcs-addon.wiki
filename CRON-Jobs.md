@@ -20,6 +20,11 @@ The CRON send customers notifications of expiring services and create renewal in
 In order to send a certificate to the client when the SSL order changes to active status, set the following command line cron (every 3 hours suggested):
 <pre><b>0 3 * * * php -q /var/www/whmcs/modules/addons/SSLCENTERWHMCS/cron/certificateSender.php</b></pre>
 
+## cron
+This CRON checks the status of the certificates, sets the status Terminated if necessary, also checks the expiration date and synchronizes the next due date in WHMCS. Please set up a following CRON command line (every hour suggested):
+
+<pre><b>0 */1 * * * php -q /var/www/whmcs/modules/addons/SSLCENTERWHMCS/cron/cron.php</b></pre>
+
 ## APIPriceUpdater
 In order to synchronize the WHMCS product prices with the API product prices, set the following command line cron (every 3rd day suggested). If the CRON has been set as above and the "Price auto-download" option has been selected for a given product, the prices for this product will be updated to those from the API within 3 days.
 

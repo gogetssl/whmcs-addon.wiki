@@ -29,4 +29,5 @@
 * Errors and problems
   * [Most common issues](https://github.com/gogetssl/whmcs-addon/wiki/Errors-and-Problems) 
   * [Activity LOG](https://github.com/gogetssl/whmcs-addon/wiki/activity-log) 
+  * [Force SSL files update](https://github.com/gogetssl/whmcs-addon/wiki/Force-SSL-files-update)
 

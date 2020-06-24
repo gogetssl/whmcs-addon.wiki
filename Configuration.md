@@ -1,6 +1,13 @@
+## Order placement process
+
+You must set up all products with the option: "Automatically setup the product as soon as the first payment is received" to make SSL addon automation works properly
+
+### Steps
+
 1. Select and purchase the service with the certificate.
 
 ![alt text](https://my.gogetssl.com/assets/img/whmcs_order_01.jpg "Order")
+
 2. After settling the payment, click on the configuration link that you will receive on your email box, or proceed directly to the product and click on ‘Configure Now’.
 
 ![alt text](https://my.gogetssl.com/assets/img/whmcs_order_02.jpg "Order")

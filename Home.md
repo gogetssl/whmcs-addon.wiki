@@ -1,5 +1,6 @@
 ## Latest major SSL addon updates
 ### Starting at v2.5.0c
+* WHMCS v8.0.x supported
 * HTTP/DNS validation methods for all Digicert, RapidSSL, Thawte, Geotrust products
 * LEI code field added to all OV/EV orders
 * [Subscription details](https://github.com/gogetssl/whmcs-addon/wiki/Subscription-SSL). Now there are 5 dates related to SSL dates

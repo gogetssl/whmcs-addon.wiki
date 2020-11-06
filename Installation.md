@@ -1,5 +1,5 @@
 1. Download the ZIP file of the [latest release](https://github.com/gogetssl/whmcs-addon/releases). 
-2. Extract the ZIP file locally
+2. Extract the ZIP files locally
 3. Transfer the "modules" folder to the WHMCS root directory.
 4. Go to ‘Setup’ → ‘Addon Modules’.
 5. Find the addon ‘SSLCENTER WHMCS’ on the list and activate it.

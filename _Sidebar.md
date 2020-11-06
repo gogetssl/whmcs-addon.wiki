@@ -16,6 +16,7 @@
 * Products
   * [SSL Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SSL-Certificates)
   * [SAN Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)
+  * [Subscription SSL](https://github.com/gogetssl/whmcs-addon/wiki/Subscription-SSL)
 * Client Area
   * [Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Configuration)
   * [Action Buttons](https://github.com/gogetssl/whmcs-addon/wiki/Action-Buttons)

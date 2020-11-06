@@ -1,3 +1,9 @@
+## Latest major SSL addon updates
+### Starting at v2.5.0c
+* HTTP/DNS validation methods for all Digicert, RapidSSL, Thawte, Geotrust products
+* LEI code field added to all OV/EV orders
+* [Subscription details](https://github.com/gogetssl/whmcs-addon/wiki/Subscription-SSL). Now there are 5 dates related to SSL dates
+
 ## Wiki Navigation
 * Addon Setup
   * [Installation](https://github.com/gogetssl/whmcs-addon/wiki/Installation)
@@ -16,6 +22,7 @@
 * Products
   * [SSL Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SSL-Certificates)
   * [SAN Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)
+  * [Subscription SSL](https://github.com/gogetssl/whmcs-addon/wiki/Subscription-SSL)
 * Client Area
   * [Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Configuration)
   * [Action Buttons](https://github.com/gogetssl/whmcs-addon/wiki/Action-Buttons)
@@ -30,4 +37,3 @@
   * [Most common issues](https://github.com/gogetssl/whmcs-addon/wiki/Errors-and-Problems) 
   * [Activity LOG](https://github.com/gogetssl/whmcs-addon/wiki/activity-log) 
   * [Force SSL files update](https://github.com/gogetssl/whmcs-addon/wiki/Force-SSL-files-update)
-

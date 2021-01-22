@@ -1,4 +1,9 @@
 ## Latest major SSL addon updates
+
+### Starting at v2.5.4a
+* Resell SSL certificates via sub-reseller using WHMCS Reselling module
+
+
 ### Starting at v2.5.0c
 * WHMCS v8.0.x supported
 * HTTP/DNS validation methods for all Digicert, RapidSSL, Thawte, Geotrust products

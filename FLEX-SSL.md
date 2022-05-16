@@ -1,0 +1,1 @@
+Starting at the 2.7.0 version we offer FLEX SSL support. 

@@ -1,5 +1,9 @@
 ## Latest major SSL addon updates
 
+### Starting at 2.7.0
+* Modules Garden DNS Manager integration
+* Flex SSL integration
+
 ### Starting at v2.5.4a
 * Resell SSL certificates via sub-reseller using WHMCS Reselling module
 
@@ -29,6 +33,7 @@
   * [SSL Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SSL-Certificates)
   * [SAN Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)
   * [Subscription SSL](https://github.com/gogetssl/whmcs-addon/wiki/Subscription-SSL)
+  * [Flex SSL](https://github.com/gogetssl/whmcs-addon/wiki/FLEX-SSL)
 * Client Area
   * [Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Configuration)
   * [Action Buttons](https://github.com/gogetssl/whmcs-addon/wiki/Action-Buttons)

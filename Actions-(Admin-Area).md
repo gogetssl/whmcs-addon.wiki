@@ -15,4 +15,5 @@ to the customer via email.
 10. ‘View Certificate’ – opens the certificate window.
 11. ‘Reissue Certificate’ - the reissue method with SSL certificate reissues the
 chosen procedure.
-![alt text](https://my.gogetssl.com/assets/img/whmcs_admin_01.jpg "Admin Area Actions")
+
+![alt text](https://www.gogetssl.com/media/images/whmcs-admin.png "Admin Area Actions")

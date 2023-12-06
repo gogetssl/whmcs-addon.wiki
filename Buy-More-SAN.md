@@ -1,16 +1,35 @@
-### Feature to "Buy More SAN items" for Multi-Domain SSL certificates
-Follow the instructions, in order to allow your customers to purchase additional SAN items 
+### Feature to "Buy More SAN items" for Multi-Domain/SAN SSL certificates
+Follow the instructions to allow your customers to purchase additional SAN items. 
 
-1. Go to Setup -> Products/Services
-2. Edit the appropriate product
-3. Go to the Upgrades tab and check the Configurable Options box (Tick this box to allow Upgrading/Downgrading of configurable options).
+1. Go to Addons -> SSL CENTER WHMCS -> Product configuration
+2. Find Multi-domain/SAN product
 
-![alt text](https://my.gogetssl.com/assets/img/whmcs_buysan_01.png "Buy more SAN")
+![alt text](https://www.gogetssl.com/media/images/whmcs-product-setup.png "Buy more SAN")
 
-4. From now the "Upgrade/Downgrade Options" should be available on the product details page in the client area of the side panel.
-<html><br></html>
+3. Enable: "Enable SANs"
+4. Click Configurable Options SAN -> "Generate" button (the page will reload)
+5. Click Configurable Options SAN -> "Edit prices"
+5. Set pricing
 
-![alt text](https://my.gogetssl.com/assets/img/whmcs_buysan_02.png "Buy more SAN")
+![alt text](https://www.gogetssl.com/media/images/whmcs-san-prices.png "Buy more SAN")
 
-5.An appropriate invoice will be generated once upgrade submitted. After payment, the service will be modified accordingly. In order to add additional SAN domains, you should run the "Reissue" action of the certificate. Please note, it is possible to modify SAN items only when SSL is Issued/Active.<html><br></html>
-![alt text](https://my.gogetssl.com/assets/img/whmcs_buysan_03.png "Buy more SAN")
+6. Click "Save changes"
+7. Find "Included Single SANs" field and enable a number of SAN items included in the product by default.
+8. Go to the end of the page and click "Save"
+
+Now, your clients can purchase SAN SSL certificates with additional SAN items.
+
+![alt text](https://www.gogetssl.com/media/images/whmcs-configure.png "Buy more SAN")
+
+## Upgrade existing order
+Your customers may purchase more SAN items using the Upgrade option, please note, it is possible to purchase more SAN items when SSL is issued and active ONLY. 
+
+![alt text](https://www.gogetssl.com/media/images/whmcs-product-upgrade.png "Buy more SAN")
+
+1. Click "Upgrade/Downgrade Options"
+2. Select the number of SAN items to purchase
+
+![alt text](https://www.gogetssl.com/media/images/whmcs-upgrade-san.png "Buy more SAN")
+
+3. Click "Continue"
+4. A new invoice will be generated. After the payment, the service will be modified accordingly. To add additional SAN domains, you should run the "Reissue" action of the certificate.

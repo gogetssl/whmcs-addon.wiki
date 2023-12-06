@@ -16,4 +16,4 @@ to the customer via email.
 11. ‘Reissue Certificate’ - the reissue method with SSL certificate reissues the
 chosen procedure.
 
-![alt text](https://www.gogetssl.com/media/images/whmcs-admin.png "Admin Area Actions")
+![alt text](https://www.gogetssl.com/media/images/whmcs-admin2.png "Admin Area Actions")

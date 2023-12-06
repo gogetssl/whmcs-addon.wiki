@@ -21,7 +21,7 @@ Using that section you can select the e-mail template from the list to send issu
 * Option to show/hide SSL order summary in the client area
 * List of pages with visible sidebar. Enter a list of pages separated by a comma, if you leave the field sidbear empty it will be visible on each page. (for example clientareaproducts,clientareaproductdetails,clientareainvoices)
 
-![alt text](https://gogetssl-cdn.s3.eu-central-1.amazonaws.com/github/whmcs_summary.png "SSL addon summary")
+![alt text](https://www.gogetssl.com/media/images/whmcs-order-stats.png "SSL addon summary")
 
 ### Validation Settings
 Option to disable E-mail Domain validation method keeping only HTTP/HTTPS and DNS CNAME

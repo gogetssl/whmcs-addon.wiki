@@ -141,17 +141,27 @@ Using our WHMCS SSL addon you can sell Multi-Domain (SAN) SSL certificates. On t
     <td>5</td>
     <td>250</td>
   </tr> <tr>
-	 <td>Symantec</td>
+	 <td>Digicert</td>
+    <td>Basic EV</td>
+    <td>3</td>
+    <td>250</td>
+  </tr> <tr>
+	 <td>Digicert</td>
+    <td>Basic OV</td>
+    <td>3</td>
+    <td>250</td>
+  </tr><tr>
+	 <td>Digicert</td>
     <td>Secure Site</td>
     <td>1</td>
     <td>250</td>
   </tr> <tr>
-	 <td>Symantec</td>
+	 <td>Digicert</td>
     <td>Secure Site EV</td>
     <td>1</td>
     <td>250</td>
   </tr> <tr>
- <td>Symantec</td>
+ <td>Digicert</td>
     <td>Secure Site PRO</td>
     <td>1</td>
     <td>250</td>

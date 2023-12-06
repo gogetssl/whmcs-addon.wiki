@@ -2,7 +2,8 @@
 
 1. Login to Management Platform and go to "Reseller Modules" [GOGETSSL API Settings](https://my.gogetssl.com/en/user/api/)
 
-![alt text](https://gogetssl.com/media/images/whmcs-api-gen2.png "API settings")
+![alt text](https://gogetssl.com/media/images/whmcs-api-gen3.png "API settings")
+
 2. Generate API Password
 2. Next, go to ‘Addons’ → ‘SSLCENTER WHMCS’.
 3. Open the ‘Configuration’ tab.

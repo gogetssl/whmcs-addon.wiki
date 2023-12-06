@@ -13,7 +13,6 @@
   * [Orders Summary](https://github.com/gogetssl/whmcs-addon/wiki/Orders-Summary)
   * [Setup SAN prices](https://github.com/gogetssl/whmcs-addon/wiki/Setup-SAN-prices)
   * [Currency conversion](https://github.com/gogetssl/whmcs-addon/wiki/Currency-conversion)
-  * [Migration to v.2](https://github.com/gogetssl/whmcs-addon/wiki/Migration-to-v.2)
 * Products
   * [SSL Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SSL-Certificates)
   * [SAN Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)

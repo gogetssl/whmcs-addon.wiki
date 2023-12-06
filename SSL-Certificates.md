@@ -12,6 +12,7 @@ You are allowed to resell all of our SSL products listed below:
 * GoGetSSL™ Public IP SAN
 * GoGetSSL™ Unlimited Trial
 * GoGetSSL™ Wildcard SSL
+* GoGetSSL™ Secure Domain SSL
 
 ### Sectigo (formerly Comodo CA)
 * Sectigo EnterpriseSSL
@@ -40,7 +41,6 @@ You are allowed to resell all of our SSL products listed below:
 * Sectigo SSL UCC DV
 * Sectigo SSL UCC OV
 * Sectigo SSL Wildcard
-* Sectigo Trial SSL
 * Sectigo UCC DV Wildcard SSL
 * Sectigo UCC OV Wildcard SSL
 
@@ -57,16 +57,19 @@ You are allowed to resell all of our SSL products listed below:
 
 ### RapidSSL
 * RapidSSL Standard
-* RapidSSL Trial
-* RapidSSL WildcardSSL
+* RapidSSL wildcardSSL
 
-### Symantec (DigiCert CA)
-* Symantec Secure Site
-* Symantec Secure Site EV
-* Symantec Secure Site PRO
-* Symantec Secure Site PRO EV
-* Symantec Secure Site PRO Wildcard
-* Symantec Secure Site Wildcard
+### DigiCert
+* DigiCert EV Multi-Domain
+* DigiCert Multi-Domain SSL
+* DigiCert Basic EV SSL
+* DigiCert Wildcard SSL
+* DigiCert Secure Site
+* DigiCert Secure Site EV
+* DigiCert Secure Site PRO
+* DigiCert Secure Site PRO EV
+* DigiCert Secure Site PRO Wildcard
+* DigiCert Secure Site Wildcard
 
 ### Thawte
 * Thawte SSL 123

@@ -7,4 +7,4 @@ Starting at version 1.0.27 you can manually import orders from Client area via A
 4. Select existing customer in WHMCS to add SSL to
 5. Click Import button
 
-![alt text](https://my.gogetssl.com/assets/img/whmcs_import_01.jpg "Import SSL")
+![alt text](https://www.gogetssl.com/media/images/whmcs-import.png "Import SSL")

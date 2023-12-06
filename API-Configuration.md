@@ -11,4 +11,4 @@
 5. Click on ‘Test Connection’. If you have typed in the correct data into the API,
 you should receive the ‘Connection established’ notification upon doing so.
 
-![alt text](https://my.gogetssl.com/assets/img/whmcs_api_02.jpg "API settings")
+![alt text](https://gogetssl.com/media/images/whmcs-api-gen4.png "API settings")

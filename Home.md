@@ -1,5 +1,8 @@
 ## Latest major SSL addon updates
 
+### Starting at 2.9.0
+* [cPanel AutoSSL](https://github.com/gogetssl/whmcs-addon/wiki/cPanel-AutoSSL) feature added
+
 ### Starting at 2.7.0
 * Modules Garden DNS Manager integration
 * Flex SSL integration

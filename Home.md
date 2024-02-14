@@ -31,6 +31,7 @@
   * [Orders Summary](https://github.com/gogetssl/whmcs-addon/wiki/Orders-Summary)
   * [Setup SAN prices](https://github.com/gogetssl/whmcs-addon/wiki/Setup-SAN-prices)
   * [Currency conversion](https://github.com/gogetssl/whmcs-addon/wiki/Currency-conversion)
+  * [cPanel-AutoSSL](https://github.com/gogetssl/whmcs-addon/wiki/cPanel-AutoSSL)
 * Products
   * [SSL Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SSL-Certificates)
   * [SAN Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)

@@ -25,6 +25,7 @@
   * [Action Buttons](https://github.com/gogetssl/whmcs-addon/wiki/Action-Buttons)
   * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Process)
   * [Buy More SAN](https://github.com/gogetssl/whmcs-addon/wiki/Buy-More-SAN)
+  * [Guide Messages](https://github.com/gogetssl/whmcs-addon/wiki/Guide-Messages)
 * Admin Area 
   * [Actions](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Admin-Area))
 * Notifications

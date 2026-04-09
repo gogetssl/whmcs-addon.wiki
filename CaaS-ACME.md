@@ -4,6 +4,8 @@ Managing SSL certificates shouldn’t be a hassle. With [Sectigo ACME](https://w
 
 It is now available in our WHMCS module starting with version 3.0.0.
 
+ACME Client installation manuals: [GoGetSSL Knowledge-Base](https://www.gogetssl.com/wiki/acme-kb/)
+
 ## Module Setup
 
 ### STEP 1 - Renewal settings
@@ -60,3 +62,49 @@ The subscription for the ACME CaaS product will never end when you enable the Au
 
 2. Add your domains 
 3. Click "Submit Configuration"
+4. Thats it. All done. In just 5-30 seconds, all ACME EAB credentials will be available.
+
+### Order Details
+Once order 
+<img width="811" height="917" alt="acme-details" src="https://github.com/user-attachments/assets/d4dd80bd-67d5-4918-9399-71c6d09c2900" />
+
+* Order status 
+* Product name
+* ACME account ID 
+* EAB MAC ID  
+     - Required to set up ACME Client
+* EAB MAC key 
+     - Required to set up ACME Client
+* Server URL 
+     - Required to set up ACME Client
+* Subscription expire date 
+     - The date when the subscription will be extended for another 1-year IF Auto-renewal not canceled 
+* Auto-renewal  
+     - IF enabled, the plugin will generate a renewal invoice and extend the subscription for another year
+* Domains
+     - Domain name
+     - Type (Single/Wildcard)
+     - Status (Active/Removed)
+     - Date Added 
+     - Remove button
+ 
+Total SANs | Single Domains: 2 / 5 Wildcard Domains: 2 / 4 Both Types: 4 / 9
+-- | --
+Actions
+
+<!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment-->
+Total SANs | Single Domains: 2 / 5 Wildcard Domains: 2 / 4 Both Types: 4 / 9
+-- | --
+Actions
+
+<!--EndFragment-->
+</body>
+</html>
+ 
+ 
+
+

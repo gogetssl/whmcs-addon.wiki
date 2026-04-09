@@ -1,4 +1,4 @@
-# Never Worry About Expiring SSLs Again - Automate with ACME
+## Never Worry About Expiring SSLs Again - Automate with ACME
 
 Managing SSL certificates shouldn’t be a hassle. With [Sectigo ACME](https://www.gogetssl.com/sectigo/acme-caas/) (Automatic Certificate Management Environment) automation, you can eliminate manual installations, reduce human error, and ensure your certificates never expire.
 
@@ -65,7 +65,8 @@ The subscription for the ACME CaaS product will never end when you enable the Au
 4. Thats it. All done. In just 5-30 seconds, all ACME EAB credentials will be available.
 
 ### Order Details
-Once order 
+Once the order is completed, the client will have the next order details.
+
 <img width="811" height="917" alt="acme-details" src="https://github.com/user-attachments/assets/d4dd80bd-67d5-4918-9399-71c6d09c2900" />
 
 * Order status 
@@ -87,24 +88,28 @@ Once order
      - Status (Active/Removed)
      - Date Added 
      - Remove button
- 
-Total SANs | Single Domains: 2 / 5 Wildcard Domains: 2 / 4 Both Types: 4 / 9
--- | --
-Actions
+* Total SANs
+     - Single Domains: 2/5
+          - The first number is used for domains
+          - The second number is the total purchased domains (available slots)
+     - Wildcard Domains: 2/4
+          - The first number is used for Wildcard domains
+          - The second number is the total purchased domains (available slots)
+     - Both Types: 4/9
+          - The first number is the total domains used (Single + Wildcard)
+          - The second number is the total purchased domains (available slots)
+* Action buttons
+     - Add Domain
+          - Add new domains if there are FREE SLOTS available
+     - Buy more domains
+          - Purchase more domains (slots) for the subscription, using the WHMCMS Upgrade/Downgrade functionality
+     - Stop auto-renewal
+          - IF Disabled, the subscription will be active till expiration, and no renewal will be available
+     - Cancel subscription
+          - Cancellation of subscription. The funds will be returned if canceled within 30 days from the order date
 
-<!--EndFragment-->
-</body>
-</html><html>
-<body>
-<!--StartFragment-->
-Total SANs | Single Domains: 2 / 5 Wildcard Domains: 2 / 4 Both Types: 4 / 9
--- | --
-Actions
-
-<!--EndFragment-->
-</body>
-</html>
- 
+## Renewal 
+Description is coming 
  
 
 

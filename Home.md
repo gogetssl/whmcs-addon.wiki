@@ -2,6 +2,7 @@
 
 ### Starting at 3.0.0
 * [CaaS/ACME](https://github.com/gogetssl/whmcs-addon/wiki/CaaS-ACME) ACME with subscription product added
+* WHMCS 9x+ Support
 
 ### Starting at 2.9.0
 * [cPanel AutoSSL](https://github.com/gogetssl/whmcs-addon/wiki/cPanel-AutoSSL) feature added

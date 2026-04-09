@@ -65,7 +65,7 @@ The subscription for the ACME CaaS product will never end when you enable the Au
 4. Thats it. All done. In just 5-30 seconds, all ACME EAB credentials will be available.
 
 ### Order Details
-Once the order is completed, the client will have the next order details.
+Once the order is completed, the client will receive the details for the next order.
 
 <img width="811" height="917" alt="acme-details" src="https://github.com/user-attachments/assets/d4dd80bd-67d5-4918-9399-71c6d09c2900" />
 
@@ -102,7 +102,7 @@ Once the order is completed, the client will have the next order details.
      - Add Domain
           - Add new domains if there are FREE SLOTS available
      - Buy more domains
-          - Purchase more domains (slots) for the subscription, using the WHMCMS Upgrade/Downgrade functionality
+          - Purchase more domains (slots) for the subscription, using the WHMCS Upgrade/Downgrade functionality
      - Stop auto-renewal
           - IF Disabled, the subscription will be active till expiration, and no renewal will be available
      - Cancel subscription

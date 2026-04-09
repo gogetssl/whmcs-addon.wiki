@@ -14,6 +14,7 @@
   * [Setup SAN prices](https://github.com/gogetssl/whmcs-addon/wiki/Setup-SAN-prices)
   * [Currency conversion](https://github.com/gogetssl/whmcs-addon/wiki/Currency-conversion)
   * [cPanel-AutoSSL](https://github.com/gogetssl/whmcs-addon/wiki/cPanel-AutoSSL)
+  * [CaaS/ACME](https://github.com/gogetssl/whmcs-addon/wiki/CaaS-ACME)
 
 * Products
   * [SSL Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SSL-Certificates)

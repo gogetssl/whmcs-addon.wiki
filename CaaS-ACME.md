@@ -109,7 +109,22 @@ Once the order is completed, the client will have the next order details.
           - Cancellation of subscription. The funds will be returned if canceled within 30 days from the order date
 
 ## Renewal 
-Description is coming 
+The logic of a subscription product is a never-ending product; the client sets up their ACME client once and no reissues, no new setups, just a payment, similar to domain names. 
+
+You have to enable "Create automatic renewal invoice" in Subscription Orders (Plugin settings). 
+There is another setting, "Days before expiry", which triggers WHMCS to generate a renewal invoice (0, 3, 7, 10, 14, 21, 31). It is basically when the renewal invoice will be generated. We suggest 14-21 days.
+
+**Important (!)**
+* IF the renewal invoice is not paid, the subscription will be terminated on the last day, with no option to reactivate. 
+* Even if Admin sets auto-renewal in the WHMCS Plugin, the client may stop Auto-Renewal from the order page. 
+
+## New email templates
+
+For that subscription product, we created 3 new email templates
+* SSLCenter - ACME Subscription Configuration Custom 
+* SSLCenter - ACME Subscription Expiration Custom 
+* SSLCenter - ACME Subscription Renewal Custom 
+
  
 
 

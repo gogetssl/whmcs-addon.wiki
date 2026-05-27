@@ -1,5 +1,8 @@
 ## Latest major SSL addon updates
 
+### Starting at v3.0.3
+Complete compatibility with [Lagom Smart Order Form](https://www.modulesgarden.com/products/whmcs/lagom-smart-order-form) from Modules Garden
+
 ### Starting at 3.0.0
 * [CaaS/ACME](https://github.com/gogetssl/whmcs-addon/wiki/CaaS-ACME) ACME with subscription product added
 * WHMCS 9x+ Support

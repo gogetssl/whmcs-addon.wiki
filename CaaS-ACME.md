@@ -33,7 +33,7 @@ The subscription for the ACME CaaS product will never end when you enable the Au
      - Maximum Allowed. Set 255. 
      - One Time/Monthly. Set your own price. On the sample we use 79$
 4. Configurable Options Wildcard SAN -> Click "Edit prices"
-     - Maximum Allowed. Set 2550. 
+     - Maximum Allowed. Set 255. 
      - One Time/Monthly. Set your own price. On the sample we use 79$
      - **Important NOTE(!).** To validate a wildcard domain via the ACME protocol, the client must have DNS control over the server; only a few clients have it set, so be careful selling it. For Single domains, ACME will create a validation file at http://<YOUR_DOMAIN>/.well-known/acme-challenge/<TOKEN> without issue. 
 5. Included Single SANs and Included Wildcard SANs. This setting says how many SANs are included in the base product. We suggest keeping 0. Of course, you can set the default number of included SANs and charge higher prices. 

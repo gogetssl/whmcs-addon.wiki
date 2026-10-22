@@ -23,3 +23,5 @@ Open the SSL service in WHMCS: *Clients → client → Products/Services → SSL
 The *Module* tab of the service shows the API order ID, partner order ID, configuration and order status, domain, validity dates and SANs.
 
 **Install certificate on** (since 3.2.0): choose which of the client's cPanel hosting services the certificate is installed on, and switch on automatic installation and reissue. Click **Save Changes** to apply. See [Automatic cPanel Installation](https://github.com/gogetssl/whmcs-addon/wiki/Automatic-cPanel-Installation#install-certificate-on).
+
+![Admin Module tab](https://raw.githubusercontent.com/wiki/gogetssl/whmcs-addon/images/admin-module-tab.png "Admin Module tab")

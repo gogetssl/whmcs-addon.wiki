@@ -58,6 +58,8 @@ Since 3.2.0 you can choose **which** hosting service a certificate is installed 
 
 **Admin area:** Clients → client → Products/Services → SSL service → *Module* tab → **Install certificate on**, then **Save Changes**.
 
+![Install certificate on (admin)](https://raw.githubusercontent.com/wiki/gogetssl/whmcs-addon/images/admin-module-tab.png "Install certificate on (admin)")
+
 **Client area:** certificate page → **Automatic cPanel Installation** panel → **Save Changes**.
 
 ![Install certificate on](https://raw.githubusercontent.com/wiki/gogetssl/whmcs-addon/images/install-certificate-on.png "Install certificate on")

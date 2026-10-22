@@ -10,12 +10,12 @@ ACME Client installation manuals: [GoGetSSL Knowledge-Base](https://www.gogetssl
 
 ### STEP 1 - Renewal settings
 On the module's dashboard, scroll down to Renewal Settings (Subscription billing). Here you will have two settings:
-* Create automatical renewal invoice
+* Create automatic renewal invoice
 * Send expiration notifications
 
 <img width="614" height="680" alt="whmcs-settings-caas-01" src="https://github.com/user-attachments/assets/52e02df1-cba1-4869-bc22-fc5725d4865e" />
 
-The subscription for the ACME CaaS product will never end when you enable the Autotical renewal invoice creation. The client can stop auto-renewal on the order page. 
+The subscription for the ACME CaaS product will never end when you enable automatic renewal invoice creation. The client can stop auto-renewal on the order page. 
 
 ### STEP 2 - Product creation
 1. Go to Products Creator in the Module
@@ -62,7 +62,7 @@ The subscription for the ACME CaaS product will never end when you enable the Au
 
 2. Add your domains 
 3. Click "Submit Configuration"
-4. Thats it. All done. In just 5-30 seconds, all ACME EAB credentials will be available.
+4. That's it. All done. In just 5-30 seconds, all ACME EAB credentials will be available.
 
 ### Order Details
 Once the order is completed, the client will receive the details for the next order.
@@ -118,13 +118,13 @@ There is another setting, "Days before expiry", which triggers WHMCS to generate
 * IF the renewal invoice is not paid, the subscription will be terminated on the last day, with no option to reactivate. 
 * Even if Admin sets auto-renewal in the WHMCS Plugin, the client may stop Auto-Renewal from the order page. 
 
-## New email templates
+## Email templates
 
-For that subscription product, we created 3 new email templates
-* SSLCenter - ACME Subscription Configuration Custom 
-* SSLCenter - ACME Subscription Expiration Custom 
-* SSLCenter - ACME Subscription Renewal Custom 
+For the subscription product the addon creates 3 email templates (see [Email Templates](https://github.com/gogetssl/whmcs-addon/wiki/Email-Templates)):
+* **SSLCenter - ACME Subscription Configuration**: sent after the order, with the configuration link
+* **SSLCenter - ACME Subscription Expiration**: sent before the subscription expires
+* **SSLCenter - ACME Subscription Renewal**: confirmation after the renewal invoice is paid (subject "ACME Subscription Renewed")
 
- 
+## API Partner Code
 
-
+CaaS/ACME uses GoGetSSL API v2. Make sure the **API Partner Code** is set on the [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration) page.

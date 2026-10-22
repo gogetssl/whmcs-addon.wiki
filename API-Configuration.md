@@ -1,14 +1,20 @@
-### The SSL addon requires to generate API password.
+## API Configuration
 
-1. Login to Management Platform and go to "Reseller Modules" [GOGETSSL API Settings](https://my.gogetssl.com/en/user/api/)
+The addon connects to GoGetSSL with your API credentials.
 
-![alt text](https://gogetssl.com/media/images/whmcs-api-gen3.png "API settings")
+1. Log in to your GoGetSSL account and open **Reseller Modules → API settings** ([GoGetSSL API settings](https://my.gogetssl.com/en/user/api/)).
 
-2. Generate API Password
-2. Next, go to ‘Addons’ → ‘SSLCENTER WHMCS’.
-3. Open the ‘Configuration’ tab.
-4. Enter your login and password in the corresponding fields
-5. Click on ‘Test Connection’. If you have typed in the correct data into the API,
-you should receive the ‘Connection established’ notification upon doing so.
+![API settings](https://gogetssl.com/media/images/whmcs-api-gen3.png "API settings")
 
-![alt text](https://gogetssl.com/media/images/whmcs-api-gen4.png "API settings")
+2. Generate an **API password**. The login is the same as for your GoGetSSL account.
+3. In WHMCS, go to **Addons → SSLCENTER WHMCS → Configuration**.
+4. Enter the **Login** and **Password**.
+5. Enter the **API Partner Code**. It is needed for features that use GoGetSSL API v2: [CaaS/ACME](https://github.com/gogetssl/whmcs-addon/wiki/CaaS-ACME) and [AutoInstall SSL](https://github.com/gogetssl/whmcs-addon/wiki/AutoInstall-SSL).
+6. Click **Test Connection**. With correct data you see *Connection established*.
+7. Click **Save**.
+
+![API settings](https://gogetssl.com/media/images/whmcs-api-gen4.png "API settings")
+
+Saving the configuration resets the stored API session, so new credentials are used immediately.
+
+If you see *"Check your username and password"* on certificate pages, the API password has expired or changed. Generate a new one and save it here.

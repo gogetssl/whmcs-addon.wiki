@@ -1,19 +1,25 @@
-### Options available in the admin area:
+## Admin area actions
 
-1. ‘Create’ – initiates the certificate ordering process. After clicking on the product, it changes to ‘Active’ and clients in their client area are enabled to configure the certificate.
-2. ‘Suspend’ – suspends a service in the WHMCS. The client is not able to configure or manage the certificate.
-3. ‘Unsuspend’ – unsuspends a service in the WHMCS.
-4. ‘Renew’ – restores a certificate in GoGetSSL.
-5. ‘Terminate’ – cancels orders in GoGetSSL.
-6. ‘Manage SSL’ – logs as a client and moves directly to the ‘Product Details’ page
-of the certificate.
-7. ‘Resend Approver Emails’ – re-sends an approver email to a client on the
-domain/domains they have configured.
-8. ‘Resend Certificate’ – if the order has ‘Active’ status, the certificate will be sent
-to the customer via email.
-9. ‘Change Approver Email’ – changes the verification email assigned to the order.
-10. ‘View Certificate’ – opens the certificate window.
-11. ‘Reissue Certificate’ - the reissue method with SSL certificate reissues the
-chosen procedure.
+Open the SSL service in WHMCS: *Clients → client → Products/Services → SSL service*.
 
-![alt text](https://www.gogetssl.com/media/images/whmcs-admin2.png "Admin Area Actions")
+### Standard WHMCS module commands
+* **Create:** creates the order with GoGetSSL. The service becomes *Active* and the client can configure the certificate.
+* **Suspend / Unsuspend:** suspends the service in WHMCS; the client cannot configure or manage the certificate while suspended.
+* **Terminate:** cancels the order with GoGetSSL.
+* **Renew:** renews the certificate.
+
+### Addon buttons
+* **Manage SSL:** logs in as the client and opens the certificate page.
+* **Resend Approver Email:** resends the validation email.
+* **Change Approver Email:** changes the approver email of the order.
+* **Resend Certificate:** emails the issued certificate to the client.
+* **View Certificate:** shows the certificate, CA bundle and CSR.
+* **Reissue Certificate:** reissues the certificate (new CSR, changed SANs).
+* **Recheck Certificate Details:** reloads the order details from GoGetSSL.
+
+![Admin Area Actions](https://www.gogetssl.com/media/images/whmcs-admin2.png "Admin Area Actions")
+
+### Module tab
+The *Module* tab of the service shows the API order ID, partner order ID, configuration and order status, domain, validity dates and SANs.
+
+**Install certificate on** (since 3.2.0): choose which of the client's cPanel hosting services the certificate is installed on, and switch on automatic installation and reissue. Click **Save Changes** to apply. See [Automatic cPanel Installation](https://github.com/gogetssl/whmcs-addon/wiki/Automatic-cPanel-Installation#install-certificate-on).

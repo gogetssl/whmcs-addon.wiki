@@ -1,63 +1,61 @@
-## Latest major SSL addon updates
+# GoGetSSL WHMCS SSL Addon (SSLCENTERWHMCS)
 
-### Starting at v3.0.3
-Complete compatibility with [Lagom Smart Order Form](https://www.modulesgarden.com/products/whmcs/lagom-smart-order-form) from Modules Garden
+Free WHMCS addon to sell, configure, validate, install and renew GoGetSSL, Sectigo, DigiCert, GeoTrust, RapidSSL and Thawte SSL certificates through the [GoGetSSL](https://www.gogetssl.com) reseller API.
 
-### Starting at 3.0.0
-* [CaaS/ACME](https://github.com/gogetssl/whmcs-addon/wiki/CaaS-ACME) ACME with subscription product added
-* WHMCS 9x+ Support
+* **Latest version and downloads:** [Releases](https://github.com/gogetssl/whmcs-addon/releases)
+* **Full change history:** `release_notes.txt` in the module package
+* **Compatibility:** WHMCS 7.x – 9.x
+* **Questions, bugs, feature requests:** [Issues](https://github.com/gogetssl/whmcs-addon/issues/new/choose)
 
-### Starting at 2.9.0
-* [cPanel AutoSSL](https://github.com/gogetssl/whmcs-addon/wiki/cPanel-AutoSSL) feature added
+## What the addon does
 
-### Starting at 2.7.0
-* Modules Garden DNS Manager integration
-* Flex SSL integration
+* **Standard SSL certificates** (DV / OV / EV, wildcard, multi-domain, FLEX): ordering, CSR generation, domain validation (email, HTTP, HTTPS, DNS), reissue, renewal and downloads directly from WHMCS. See [SSL Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SSL-Certificates).
+* **Automatic cPanel Installation:** validation files, DNS records, installation and reissue on the client's own cPanel or cPanel Extended hosting, handled by cron. See [Automatic cPanel Installation](https://github.com/gogetssl/whmcs-addon/wiki/Automatic-cPanel-Installation).
+* **Sectigo CaaS (ACME)** subscription product: certificates issued and renewed by the client's own ACME client. See [CaaS/ACME](https://github.com/gogetssl/whmcs-addon/wiki/CaaS-ACME).
+* **AutoInstall SSL (+ Automate)** subscription products: RapidSSL and GeoTrust plans installed and renewed automatically. See [AutoInstall SSL](https://github.com/gogetssl/whmcs-addon/wiki/AutoInstall-SSL).
+* **Multi-year subscriptions**, automatic renewal invoices, expiration and reissue reminders. See [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Process).
+* **Pricing tools:** automatic price download, mark-up, per-client commission, currency conversion.
 
-### Starting at v2.5.4a
-* Resell SSL certificates via sub-reseller using WHMCS Reselling module
+## Latest major updates
 
-### Starting at v2.5.0c
-* WHMCS v8.0.x supported
-* HTTP/DNS validation methods for all Digicert, RapidSSL, Thawte, Geotrust products
-* LEI code field added to all OV/EV orders
-* [Subscription details](https://github.com/gogetssl/whmcs-addon/wiki/Subscription-SSL). Now there are 5 dates related to SSL dates
+### 3.3.0
+* All client area texts of the module are translatable (both language folders and their `overrides` folders are loaded). See [Translation](https://github.com/gogetssl/whmcs-addon/wiki/Translation).
+* Certificate Activity with pagination, and date and time in the WHMCS date format.
+* All certificates use the redesigned [certificate page](https://github.com/gogetssl/whmcs-addon/wiki/Certificate-Page), including orders placed before 2.9.0.
 
-## Wiki Navigation
-* Addon Setup
-  * [Installation](https://github.com/gogetssl/whmcs-addon/wiki/Installation)
-  * [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration)
-  * [Addon Feature Setup](https://github.com/gogetssl/whmcs-addon/wiki/Addon-Feature-setup)
-  * [Translation](https://github.com/gogetssl/whmcs-addon/wiki/translation)
-  * [CRON Jobs](https://github.com/gogetssl/whmcs-addon/wiki/CRON-Jobs)
-  * [Commision Rules](https://github.com/gogetssl/whmcs-addon/wiki/Commision-rules)
-  * [LOG Settings](https://github.com/gogetssl/whmcs-addon/wiki/Log-Settings)
-  * [Product Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Product-Configuration)
-  * [Manual Import](https://github.com/gogetssl/whmcs-addon/wiki/Manual-Import)
-  * [Customization](https://github.com/gogetssl/whmcs-addon/wiki/Customization)
-  * [Orders Summary](https://github.com/gogetssl/whmcs-addon/wiki/Orders-Summary)
-  * [Setup SAN prices](https://github.com/gogetssl/whmcs-addon/wiki/Setup-SAN-prices)
-  * [Currency conversion](https://github.com/gogetssl/whmcs-addon/wiki/Currency-conversion)
-  * [cPanel-AutoSSL](https://github.com/gogetssl/whmcs-addon/wiki/cPanel-AutoSSL)
-  * [CaaS/ACME](https://github.com/gogetssl/whmcs-addon/wiki/CaaS-ACME)
-* Products
-  * [SSL Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SSL-Certificates)
-  * [SAN Values](https://github.com/gogetssl/whmcs-addon/wiki/SAN-Default-Values)
-  * [Subscription SSL](https://github.com/gogetssl/whmcs-addon/wiki/Subscription-SSL)
-  * [Flex SSL](https://github.com/gogetssl/whmcs-addon/wiki/FLEX-SSL)
-* Client Area
-  * [Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Configuration)
-  * [Action Buttons](https://github.com/gogetssl/whmcs-addon/wiki/Action-Buttons)
-  * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Process)
-  * [Buy More SAN](https://github.com/gogetssl/whmcs-addon/wiki/Buy-More-SAN)
-  * [Guide Messages](https://github.com/gogetssl/whmcs-addon/wiki/Guide-Messages)
-* Admin Area 
-  * [Actions](https://github.com/gogetssl/whmcs-addon/wiki/Actions-(Admin-Area))
-* Notifications
-  * [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Notifications)
-  * [Customers](https://github.com/gogetssl/whmcs-addon/wiki/Customers-notifications)
-* Errors and problems
-  * [Most common issues](https://github.com/gogetssl/whmcs-addon/wiki/Errors-and-Problems) 
-  * [Activity LOG](https://github.com/gogetssl/whmcs-addon/wiki/activity-log) 
+### 3.2.0 – 3.2.1
+* **Install certificate on:** choose the client's cPanel hosting service for each certificate, in the admin and client area. See [Automatic cPanel Installation](https://github.com/gogetssl/whmcs-addon/wiki/Automatic-cPanel-Installation#install-certificate-on).
+* Automatic installation can be switched on for existing certificates.
+* ModulesGarden **cPanel Extended** supported.
+* Module upgrades no longer overwrite customised email templates. See [Email Templates](https://github.com/gogetssl/whmcs-addon/wiki/Email-Templates).
+* Security: automation only uses the client's own Active or Suspended hosting services.
 
+### 3.1.x
+* New SSL Configuration page and redesigned certificate page.
+* Automatic cPanel Installation rebuilt around a cron queue (validation, installation, automatic reissue).
+* [AutoInstall SSL (+ Automate)](https://github.com/gogetssl/whmcs-addon/wiki/AutoInstall-SSL) products.
+* Revalidate button with a 3-minute cooldown, View Certificate (CRT), CSR / CRT / PEM downloads.
+* Reissue reminders sent once per certificate within its last 30 days.
 
+### 3.0.x
+* [Sectigo CaaS (ACME)](https://github.com/gogetssl/whmcs-addon/wiki/CaaS-ACME) subscription product, GoGetSSL API v2.
+* Compatibility with [Lagom Smart Order Form](https://www.modulesgarden.com/products/whmcs/lagom-smart-order-form) from ModulesGarden.
+
+### 2.12.0
+* WHMCS 9 support.
+
+### Earlier
+* 2.9.0: first version of Automatic cPanel Installation (previously called "cPanel AutoSSL").
+* 2.7.0: ModulesGarden DNS Manager integration, [FLEX SSL](https://github.com/gogetssl/whmcs-addon/wiki/FLEX-SSL).
+* 2.5.4a: [sub-resellers](https://github.com/gogetssl/whmcs-addon/wiki/Sub-Resellers-module) through ModulesGarden Products Reseller.
+* 2.5.0c: HTTP/DNS validation for DigiCert brands, LEI codes, [subscription dates](https://github.com/gogetssl/whmcs-addon/wiki/Subscription-SSL).
+
+## Where to start
+
+1. [Installation](https://github.com/gogetssl/whmcs-addon/wiki/Installation), or [Upgrade](https://github.com/gogetssl/whmcs-addon/wiki/Upgrade) from an older version
+2. [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration)
+3. [CRON Jobs](https://github.com/gogetssl/whmcs-addon/wiki/CRON-Jobs)
+4. [Product Configuration](https://github.com/gogetssl/whmcs-addon/wiki/Product-Configuration)
+5. [Addon Settings](https://github.com/gogetssl/whmcs-addon/wiki/Addon-Feature-setup)
+
+The menu on the right lists all pages.

@@ -1,4 +1,10 @@
-You are allowed to resell all of our SSL products listed below:
+You can resell the SSL products available in your GoGetSSL account. The list below gives an overview; the current list of products is loaded from the API in **Products Creator** (use **Re-sync products** to refresh it).
+
+### Subscription products
+* **Sectigo CaaS (ACME)**: see [CaaS/ACME](https://github.com/gogetssl/whmcs-addon/wiki/CaaS-ACME)
+* **AutoInstall SSL (+ Automate)**: RapidSSL Plan, RapidSSL Wildcard Plan, GeoTrust DV Plan, GeoTrust DV Wildcard Plan; see [AutoInstall SSL](https://github.com/gogetssl/whmcs-addon/wiki/AutoInstall-SSL)
+
+### Standard SSL certificates
 
 ### GoGetSSL
 * GoGetSSL™ BusinessTrust

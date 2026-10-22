@@ -8,3 +8,9 @@ There are multiple options for the renewal process controlled by the SSL Addon. 
 * Send expiration notifications. 
 * Automatic processing of renewal orders. If enabled, WHMCS would initiate the renewal process automatically. If disabled, the order will be renewed only if a customer clicks the "RENEW" button. 
 * Set the status of Unpaid for renewal invoices (default is payment pending)
+
+### Subscription billing
+For subscription products (CaaS/ACME) the separate **Renewal Settings (Subscription billing)** block sets automatic renewal invoices, the number of days before expiry and expiration notifications. See [CaaS/ACME → Renewal](https://github.com/gogetssl/whmcs-addon/wiki/CaaS-ACME#renewal).
+
+### Reissue reminders
+Multi-year subscription certificates also get a reissue reminder. See [Customer notifications](https://github.com/gogetssl/whmcs-addon/wiki/Customers-notifications#reissue-reminder).

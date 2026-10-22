@@ -1,5 +1,7 @@
 ## Order placement process
 
+> Since 3.1.0 clients configure certificates on the module's **SSL Configuration** page (*Configure Now*): install type (Automatic cPanel Installation or manual), domain, CSR (generated automatically or own CSR), validation method, contacts and SANs. See [Automatic cPanel Installation](https://github.com/gogetssl/whmcs-addon/wiki/Automatic-cPanel-Installation#client-flow-new-orders). After configuration, the certificate is managed on the [Certificate Page](https://github.com/gogetssl/whmcs-addon/wiki/Certificate-Page). The steps below show the classic WHMCS configuration.
+
 You must set up all products with the option: "Automatically setup the product as soon as the first payment is received" to make SSL addon automation works properly
 
 ### Steps

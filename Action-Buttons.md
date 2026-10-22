@@ -1,11 +1,9 @@
-Options available in the client area:
-1. ‘Reissue Certificate’ – use that option in order to reissue SSL certificate in case of:
-  * lost private Key;
-  * need to update CSR code
-  * add or change SAN items for multi-domain SSL
-2. ‘Get Private Key’ – displays a private key (only if the CSR code is generated via the built-in CSR generation service).
-3. ‘Resend Validation Email’ – re-sends an approver email to a client on the domain/domains they have configured.
-4. ‘Change Validation Email’ – changes the verification email assigned to the order.
-5. ‘Revalidate’ – allows you to change domain/domains validation methods.
-6. ‘Download Intermediate/Chain‘ file in .ca format
-7. 'Download Certificate' in .CRT format
+## Client area actions
+
+All actions available to the client on the certificate page are described on **[Certificate Page](https://github.com/gogetssl/whmcs-addon/wiki/Certificate-Page)**:
+
+* Downloads: certificate (.crt / .pem), CSR, private key, CA bundle; Send Certificate; View Certificate (CRT)
+* Install on Server and Automatic cPanel Installation
+* Change Validation Method, Resend Validation Email, Download Validation File, Revalidate
+* Renew Now
+* Reissue Certificate (WHMCS service menu), to replace the certificate after losing the private key, to update the CSR, or to change SAN items of a multi-domain certificate

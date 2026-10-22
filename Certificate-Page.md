@@ -4,6 +4,8 @@ Clients manage a configured SSL certificate on its service page in the WHMCS cli
 
 CaaS/ACME and AutoInstall SSL products have their own pages: see [CaaS/ACME](https://github.com/gogetssl/whmcs-addon/wiki/CaaS-ACME) and [AutoInstall SSL](https://github.com/gogetssl/whmcs-addon/wiki/AutoInstall-SSL).
 
+![Certificate page](https://raw.githubusercontent.com/wiki/gogetssl/whmcs-addon/images/certificate-page.png "Certificate page")
+
 ### Status banner
 Shows the certificate state: *Active & Installed*, *Active*, *Pending Validation*, *Reissue Pending*, *Expired* or *Cancelled*, with the domain and service number.
 

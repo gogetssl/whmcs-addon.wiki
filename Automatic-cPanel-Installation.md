@@ -60,6 +60,8 @@ Since 3.2.0 you can choose **which** hosting service a certificate is installed 
 
 **Client area:** certificate page → **Automatic cPanel Installation** panel → **Save Changes**.
 
+![Install certificate on](https://raw.githubusercontent.com/wiki/gogetssl/whmcs-addon/images/install-certificate-on.png "Install certificate on")
+
 The list contains only the client's own cPanel / cPanel Extended hosting services that are Active or Suspended. *Find by domain (automatic)* keeps the previous behaviour. If a linked hosting service is later terminated, the module goes back to finding an active account by domain.
 
 ## Existing certificates

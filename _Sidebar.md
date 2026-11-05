@@ -18,6 +18,7 @@
 * [Setup SAN prices](https://github.com/gogetssl/whmcs-addon/wiki/Setup-SAN-prices)
 * [Flex SSL](https://github.com/gogetssl/whmcs-addon/wiki/FLEX-SSL)
 * [Subscription SSL](https://github.com/gogetssl/whmcs-addon/wiki/Subscription-SSL)
+* [S/MIME Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SMIME-Certificates)
 * [Commission Rules](https://github.com/gogetssl/whmcs-addon/wiki/Commision-rules)
 * [Currency conversion](https://github.com/gogetssl/whmcs-addon/wiki/Currency-conversion)
 

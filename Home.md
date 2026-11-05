@@ -13,10 +13,14 @@ Free WHMCS addon to sell, configure, validate, install and renew GoGetSSL, Secti
 * **Automatic cPanel Installation:** validation files, DNS records, installation and reissue on the client's own cPanel or cPanel Extended hosting, handled by cron. See [Automatic cPanel Installation](https://github.com/gogetssl/whmcs-addon/wiki/Automatic-cPanel-Installation).
 * **Sectigo CaaS (ACME)** subscription product: certificates issued and renewed by the client's own ACME client. See [CaaS/ACME](https://github.com/gogetssl/whmcs-addon/wiki/CaaS-ACME).
 * **AutoInstall SSL (+ Automate)** subscription products: RapidSSL and GeoTrust plans installed and renewed automatically. See [AutoInstall SSL](https://github.com/gogetssl/whmcs-addon/wiki/AutoInstall-SSL).
+* **S/MIME certificates** (Sectigo and DigiCert email signing) ordered through GoGetSSL API v2, with mailbox and organization validation. See [S/MIME Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SMIME-Certificates).
 * **Multi-year subscriptions**, automatic renewal invoices, expiration and reissue reminders. See [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Process).
 * **Pricing tools:** automatic price download, mark-up, per-client commission, currency conversion.
 
 ## Latest major updates
+
+### 3.4.0
+* [S/MIME certificates](https://github.com/gogetssl/whmcs-addon/wiki/SMIME-Certificates): Sectigo SMIME MVM / MVS / OVM and DigiCert Secure Email for Individual / Business, ordered and tracked from WHMCS.
 
 ### 3.3.0
 * All client area texts of the module are translatable (both language folders and their `overrides` folders are loaded). See [Translation](https://github.com/gogetssl/whmcs-addon/wiki/Translation).

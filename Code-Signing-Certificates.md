@@ -91,7 +91,13 @@ The SSL buttons (Resend Approver Email, Reissue, View Certificate, ...) are not 
 
 ### Cancellation
 
-When the client requests the cancellation (*Request Cancellation* in the client area) and WHMCS processes it, or an administrator clicks **Terminate**, the module cancels the order at GoGetSSL. The reason sent to GoGetSSL is *Order cancelled via WHMCS by the client* when the service has a client cancellation request, otherwise *Order canceled for non-payment.* (automatic termination of unpaid services).
+When the client requests the cancellation (*Request Cancellation* in the client area) and WHMCS processes it, or an administrator clicks **Terminate**, the module cancels the order at GoGetSSL. The reason sent to GoGetSSL is:
+
+* *Order cancelled via WHMCS by the client* when the service has a client cancellation request,
+* *Order cancelled via WHMCS by the administrator* when an administrator clicks **Terminate** in the admin area (since 3.5.1),
+* *Order canceled for non-payment.* otherwise (automatic termination of unpaid services by the WHMCS cron).
+
+The same reasons are sent when SSL and S/MIME orders are terminated.
 
 ### Renewal
 

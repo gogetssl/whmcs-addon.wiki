@@ -9,7 +9,7 @@ Since **3.2.0**, upgrades only create templates that are **missing**. Existing t
 | Template | When it is sent |
 |---|---|
 | SSLCenter - Configuration Required | After the order is created; asks the client to configure the certificate. |
-| SSLCenter - Send Certificate | When the certificate is issued (certificateSender cron) or with *Send Certificate*. The template used can be changed in the addon settings. |
+| SSLCenter - Send Certificate | When the certificate is issued (certificateSender cron) or with *Send Certificate* / *Resend Certificate*. The template used can be changed in the addon settings. Besides the WHMCS service merge fields it gets `{$domain}` (the certificate's domain; filled by every sender since 3.5.1), `{$ssl_certyficate}` (CA bundle) and `{$crt_code}` (certificate). |
 | SSLCenter - Service Expiration | Expiration notifications (notifier cron). |
 | SSLCenter - Renewal | When a renewal invoice created by the addon is paid. |
 | SSLCenter - Reissue | Reminder to reissue a multi-year subscription certificate, once per certificate within its last 30 days. See [Customer notifications](https://github.com/gogetssl/whmcs-addon/wiki/Customers-notifications#reissue-reminder). |

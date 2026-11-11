@@ -14,10 +14,15 @@ Free WHMCS addon to sell, configure, validate, install and renew GoGetSSL, Secti
 * **Sectigo CaaS (ACME)** subscription product: certificates issued and renewed by the client's own ACME client. See [CaaS/ACME](https://github.com/gogetssl/whmcs-addon/wiki/CaaS-ACME).
 * **AutoInstall SSL (+ Automate)** subscription products: RapidSSL and GeoTrust plans installed and renewed automatically. See [AutoInstall SSL](https://github.com/gogetssl/whmcs-addon/wiki/AutoInstall-SSL).
 * **S/MIME certificates** (Sectigo and DigiCert email signing) ordered through GoGetSSL API v2, with mailbox and organization validation. See [S/MIME Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SMIME-Certificates).
+* **Code signing certificates** (GoGetSSL and DigiCert, OV and EV) ordered through GoGetSSL API v2, delivered on a new or existing hardware token or the client's own HSM. See [Code Signing Certificates](https://github.com/gogetssl/whmcs-addon/wiki/Code-Signing-Certificates).
 * **Multi-year subscriptions**, automatic renewal invoices, expiration and reissue reminders. See [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Process).
 * **Pricing tools:** automatic price download, mark-up, per-client commission, currency conversion.
 
 ## Latest major updates
+
+### 3.5.0
+* [Code signing certificates](https://github.com/gogetssl/whmcs-addon/wiki/Code-Signing-Certificates): GoGetSSL Code Signing, GoGetSSL EV Code Signing, DigiCert Code Signing and DigiCert EV Code Signing, with a *Certificate Delivery* option (new hardware token with the shipping as a one-time fee, existing token, own HSM).
+* S/MIME and code signing products are sold only for the billing cycles that match a GoGetSSL term.
 
 ### 3.4.0
 * [S/MIME certificates](https://github.com/gogetssl/whmcs-addon/wiki/SMIME-Certificates): Sectigo SMIME MVM / MVS / OVM and DigiCert Secure Email for Individual / Business, ordered and tracked from WHMCS.

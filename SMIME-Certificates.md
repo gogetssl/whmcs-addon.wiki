@@ -24,7 +24,7 @@ The addon recognises S/MIME products from the GoGetSSL API v2 product list (`"ca
    * **Product Name** and **Product Group** as you like,
    * **Auto Setup:** *Automatically setup the product as soon as the first payment is received*,
    * **Months:** the certificate term (12 or 24),
-   * **Pricing:** enable the billing cycles you offer and set the prices.
+   * **Pricing:** set the prices. Since 3.5.0 the creator enables only the billing cycles of the terms GoGetSSL sells (Annually = 12 months, Biennially = 24 months) and disables the others; the price updater and Products Configuration keep it that way for recurring products.
 
    The creator turns SANs off and **Require Domain** off for S/MIME products: the client enters email addresses, not domains, when configuring the certificate. Additional email addresses are entered on the configuration form, not bought as SANs.
 4. **Products Configuration:** check the product and set it to **Enabled**. With *Automatic price download* the WHMCS prices follow the GoGetSSL prices.

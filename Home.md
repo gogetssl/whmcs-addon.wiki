@@ -15,10 +15,15 @@ Free WHMCS addon to sell, configure, validate, install and renew GoGetSSL, Secti
 * **AutoInstall SSL (+ Automate)** subscription products: RapidSSL and GeoTrust plans installed and renewed automatically. See [AutoInstall SSL](https://github.com/gogetssl/whmcs-addon/wiki/AutoInstall-SSL).
 * **S/MIME certificates** (Sectigo and DigiCert email signing) ordered through GoGetSSL API v2, with mailbox and organization validation. See [S/MIME Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SMIME-Certificates).
 * **Code signing certificates** (GoGetSSL and DigiCert, OV and EV) ordered through GoGetSSL API v2, delivered on a new or existing hardware token or the client's own HSM. See [Code Signing Certificates](https://github.com/gogetssl/whmcs-addon/wiki/Code-Signing-Certificates).
+* **DigiCert X9 PKI for TLS** (OV, server and/or client authentication) ordered through GoGetSSL API v2, with the key usage chosen by the client. See [X9 PKI Certificates](https://github.com/gogetssl/whmcs-addon/wiki/X9-PKI-Certificates).
 * **Multi-year subscriptions**, automatic renewal invoices, expiration and reissue reminders. See [Renewal](https://github.com/gogetssl/whmcs-addon/wiki/Renewal-Process).
 * **Pricing tools:** automatic price download, mark-up, per-client commission, currency conversion.
 
 ## Latest major updates
+
+### 3.6.0
+* [DigiCert X9 PKI for TLS](https://github.com/gogetssl/whmcs-addon/wiki/X9-PKI-Certificates): OV certificate from the X9 Financial PKI with a *Certificate Usage* choice (server and/or client authentication, key encipherment), up to 249 SANs priced from GoGetSSL, renewal linked to the previous certificate.
+* OV and EV certificate page: the organization and contacts the client submitted are shown before the certificate is issued, with an organization validation note; the admin service page shows the organization too.
 
 ### 3.5.0
 * [Code signing certificates](https://github.com/gogetssl/whmcs-addon/wiki/Code-Signing-Certificates): GoGetSSL Code Signing, GoGetSSL EV Code Signing, DigiCert Code Signing and DigiCert EV Code Signing, with a *Certificate Delivery* option (new hardware token with the shipping as a one-time fee, existing token, own HSM).

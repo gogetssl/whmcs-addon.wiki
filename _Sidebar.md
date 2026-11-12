@@ -20,6 +20,7 @@
 * [Subscription SSL](https://github.com/gogetssl/whmcs-addon/wiki/Subscription-SSL)
 * [S/MIME Certificates](https://github.com/gogetssl/whmcs-addon/wiki/SMIME-Certificates)
 * [Code Signing Certificates](https://github.com/gogetssl/whmcs-addon/wiki/Code-Signing-Certificates)
+* [X9 PKI Certificates](https://github.com/gogetssl/whmcs-addon/wiki/X9-PKI-Certificates)
 * [Commission Rules](https://github.com/gogetssl/whmcs-addon/wiki/Commision-rules)
 * [Currency conversion](https://github.com/gogetssl/whmcs-addon/wiki/Currency-conversion)
 

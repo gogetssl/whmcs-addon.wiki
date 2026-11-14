@@ -6,12 +6,14 @@ Available since 3.5.0.
 
 ### Supported products
 
-| API product ID | Product | Certificate authority | Validation | Term |
+| GoGetSSL product ID | Product | Certificate authority | Validation | Term |
 |---|---|---|---|---|
 | 137 | GoGetSSL Code Signing | DigiCert | Organization (OV) | 12 months |
 | 138 | GoGetSSL EV Code Signing | DigiCert | Extended (EV) | 12 months |
 | 39 | DigiCert Code Signing | DigiCert | Organization (OV) | 12 months |
 | 89 | DigiCert EV Code Signing | DigiCert | Extended (EV) | 12 months |
+
+The ID is the GoGetSSL product ID. It is not the ID of the product you create in WHMCS (the number in `configproducts.php?action=edit&id=...`), which is your own and can be any number. Products Creator and the product's *Module Settings* list the GoGetSSL products by name.
 
 Prices and terms come from the GoGetSSL API v2 product list. **Cloud code signing** (GoGetSSL Cloud Code Signing, KeyLocker) is not supported by the addon.
 
@@ -29,7 +31,7 @@ The token itself is included in the certificate price; only its shipping is char
 
 ### Setup
 
-1. **API Configuration:** set the **API Partner Code** and the API v2 password on the [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration) page. Code signing uses GoGetSSL API v2 (*Reseller Modules > API Settings* in your GoGetSSL account).
+1. **API Configuration:** the API login and password on the [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration) page are all that is needed. Code signing uses GoGetSSL API v2 with the same credentials.
 2. **Products Creator:** click **Re-sync products**. The code signing products appear in the *SSLCenter Product* list.
 3. Create a product for each code signing certificate you want to sell:
    * **Product Name** and **Product Group** as you like,

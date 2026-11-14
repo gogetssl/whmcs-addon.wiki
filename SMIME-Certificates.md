@@ -6,7 +6,7 @@ Available since 3.4.0.
 
 ### Products
 
-| API product ID | Product | Certificate authority | Validation |
+| GoGetSSL product ID | Product | Certificate authority | Validation |
 |---|---|---|---|
 | 90 | SMIME Mailbox Validation Multipurpose (MVM) | Sectigo | Mailbox |
 | 87 | SMIME Mailbox Validation Strict (MVS) | Sectigo | Mailbox |
@@ -14,11 +14,13 @@ Available since 3.4.0.
 | 171 | Secure Email for Individual | DigiCert | Mailbox |
 | 172 | Secure Email for Business | DigiCert | Mailbox + organization |
 
+The ID is the GoGetSSL product ID. It is not the ID of the product you create in WHMCS (the number in `configproducts.php?action=edit&id=...`), which is your own and can be any number. Products Creator and the product's *Module Settings* list the GoGetSSL products by name.
+
 The addon recognises S/MIME products from the GoGetSSL API v2 product list (`"category": "smime"`), so S/MIME products GoGetSSL adds later work without a module update. Terms and prices come from the same list (currently 12 and 24 months).
 
 ### Setup
 
-1. **API Configuration:** set the **API Partner Code** and the API v2 password on the [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration) page. S/MIME uses GoGetSSL API v2 (*Reseller Modules > API Settings* in your GoGetSSL account).
+1. **API Configuration:** the API login and password on the [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration) page are all that is needed. S/MIME uses GoGetSSL API v2 with the same credentials.
 2. **Products Creator:** click **Re-sync products**. The S/MIME products appear in the *SSLCenter Product* list.
 3. Create a product for each S/MIME certificate you want to sell:
    * **Product Name** and **Product Group** as you like,

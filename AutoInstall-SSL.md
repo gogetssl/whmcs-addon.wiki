@@ -19,7 +19,7 @@ The addon recognises AutoInstall SSL products by these API product IDs (since 3.
 
 ### Setup
 
-1. Make sure the **API Partner Code** is set on the [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration) page. AutoInstall SSL uses GoGetSSL API v2.
+1. Make sure the API login and password are set on the [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration) page. AutoInstall SSL uses GoGetSSL API v2 with the same credentials.
 2. In **Products Creator**, create a product from one of the products above. Use **Re-sync products** first if they are not listed.
 3. In **Products Configuration**, check the pricing and set the product to **Enabled**.
 4. Set the product to *Automatically setup the product as soon as the first payment is received*.

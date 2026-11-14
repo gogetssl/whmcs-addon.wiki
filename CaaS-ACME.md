@@ -125,6 +125,6 @@ For the subscription product the addon creates 3 email templates (see [Email Tem
 * **SSLCenter - ACME Subscription Expiration**: sent before the subscription expires
 * **SSLCenter - ACME Subscription Renewal**: confirmation after the renewal invoice is paid (subject "ACME Subscription Renewed")
 
-## API Partner Code
+## API credentials
 
-CaaS/ACME uses GoGetSSL API v2. Make sure the **API Partner Code** is set on the [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration) page.
+CaaS/ACME uses GoGetSSL API v2 with the same login and password as the rest of the addon (see [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration)). No separate API v2 credentials are needed.

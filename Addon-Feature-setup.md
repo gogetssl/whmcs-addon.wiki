@@ -3,7 +3,7 @@
 All settings are on **Addons → SSLCENTER WHMCS → Configuration**.
 
 ### API
-Login, password and API Partner Code. See [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration).
+Login (your GoGetSSL account email) and API password. See [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration).
 
 ### Technical Contact
 Tick **Use Administrative Contact Details** to use the client's administrative contact as the technical contact. You can also enter a fixed technical contact for all orders (not recommended).

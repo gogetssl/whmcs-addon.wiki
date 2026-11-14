@@ -8,15 +8,17 @@ Available since 3.6.0.
 
 ### Product
 
-| API product ID | Product | Certificate authority | Validation | SANs | Wildcard |
+| GoGetSSL product ID | Product | Certificate authority | Validation | SANs | Wildcard |
 |---|---|---|---|---|---|
 | 192 | DigiCert X9 PKI for TLS | DigiCert (X9 Financial PKI) | Domain + organization (OV) | up to 249 single names | No |
+
+The ID is the GoGetSSL product ID. It is not the ID of the product you create in WHMCS (the number in `configproducts.php?action=edit&id=...`), which is your own and can be any number. Products Creator and the product's *Module Settings* list the GoGetSSL products by name.
 
 Terms and prices come from the GoGetSSL API v2 product list. An additional SAN is charged for every term.
 
 ### Setup
 
-1. **API Configuration:** set the **API Partner Code** and the API v2 password on the [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration) page. The X9 order goes through GoGetSSL API v2 (*Reseller Modules > API Settings* in your GoGetSSL account).
+1. **API Configuration:** the API login and password on the [API Configuration](https://github.com/gogetssl/whmcs-addon/wiki/API-Configuration) page are all that is needed. The X9 order goes through GoGetSSL API v2 with the same credentials.
 2. **Products Creator:** click **Re-sync products**. *DigiCert X9 PKI for TLS* appears in the *SSLCenter Product* list.
 3. Create the product:
    * **Product Name** and **Product Group** as you like,

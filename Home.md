@@ -21,6 +21,10 @@ Free WHMCS addon to sell, configure, validate, install and renew GoGetSSL, Secti
 
 ## Latest major updates
 
+### 3.11.0 – 3.11.1
+* **Link to API Order ID** on the admin service page: show a certificate bought or renewed in your GoGetSSL account on the client's existing service. See [Manual Import](https://github.com/gogetssl/whmcs-addon/wiki/Manual-Import#link-an-order-to-an-existing-service).
+* **Manage SSL** button works again on WHMCS 9: it logs in as the client and opens the certificate page in a new tab.
+
 ### 3.6.0
 * [DigiCert X9 PKI for TLS](https://github.com/gogetssl/whmcs-addon/wiki/X9-PKI-Certificates): OV certificate from the X9 Financial PKI with a *Certificate Usage* choice (server and/or client authentication, key encipherment), up to 249 SANs priced from GoGetSSL, renewal linked to the previous certificate.
 * OV and EV certificate page: the organization and contacts the client submitted are shown before the certificate is issued, with an organization validation note; the admin service page shows the organization too.
